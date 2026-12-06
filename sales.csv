@@ -1,0 +1,1001 @@
+order_id,Order Date,product,City ,Customer_Name,Segment,ShipMode,Price,discount (%),Qty,Sales ($)
+G2-ORD-1001,2026-01-01,Hoodies,Dallas,Edward Wright,Home Office,Express,52.99,0.25,3,119.23
+G2-ORD-1002,2026-01-01,Hoodies,San Jose,Amy Gomez,Home Office,Standard,52.99,0.05,1,50.34
+G2-ORD-1003,2026-01-01,Sneakers,Austin,Stephanie Parker,Home Office,Standard,92.99,0.0,2,185.98
+G2-ORD-1004,2026-01-01,T-Shirts,Fort Worth,Brian Collins,Consumer,Express,29.99,0.1,2,53.98
+G2-ORD-1005,2026-01-02,Hoodies,Dallas,Angela Roberts,Consumer,Express,55.99,0.05,1,53.19
+G2-ORD-1006,2026-01-02,Jackets,San Jose,Scott Carter,Consumer,Standard,120.99,0.05,1,114.94
+G2-ORD-1007,2026-01-02,Jackets,Dallas,Scott Rivera,Corporate,Express,123.99,0.15,1,105.39
+G2-ORD-1008,2026-01-02,Caps,Dallas,Cynthia Green,Corporate,Same Day,21.99,0.2,3,52.78
+G2-ORD-1009,2026-01-02,Jackets,Charlotte,Helen Diaz,Corporate,Standard,120.99,0.25,2,181.49
+G2-ORD-1010,2026-01-02,Caps,Dallas,Scott Diaz,Home Office,Express,21.99,0.1,3,59.37
+G2-ORD-1011,2026-01-03,T-Shirts,Columbus,Eric Mitchell,Consumer,Same Day,27.99,0.1,1,25.19
+G2-ORD-1888,2026-08-04,Sneakers,Austin,Brian Baker,Home Office,Standard,102.99,0.1,1,92.69
+G2-ORD-1013,2026-01-03,Jackets,Columbus,Laura Cruz,Corporate,Standard,122.99,0.05,1,116.84
+G2-ORD-1014,2026-01-04,Sneakers,Dallas,Ronald Hall,Consumer,Same Day,95.99,0.25,3,215.98
+G2-ORD-1015,2026-01-04,Jackets,Charlotte,Jacob Reyes,Consumer,Standard,119.99,0.1,2,215.98
+G2-ORD-1016,2026-01-04,Sneakers,Charlotte,Brian Flores,Consumer,Same Day,93.99,0.15,2,159.78
+G2-ORD-1017,2026-01-04,Jeans,Charlotte,Anna Carter,Consumer,Express,74.99,0.2,3,179.98
+G2-ORD-1018,2026-01-04,T-Shirts,San Jose,Stephen Green,Corporate,Express,25.99,0.2,2,41.58
+G2-ORD-1019,2026-01-04,Jackets,Columbus,Edward Carter,Home Office,Standard,122.99,0.2,3,295.18
+G2-ORD-1020,2026-01-04,Jackets,Dallas,Scott Rivera,Corporate,Same Day,123.99,0.15,2,210.78
+G2-ORD-1021,2026-01-05,Jeans,Dallas,Larry Evans,Consumer,Standard,69.99,0.1,2,125.98
+G2-ORD-1022,2026-01-05,Sneakers,Fort Worth,Larry Cruz,Corporate,Standard,92.99,0.1,2,167.38
+G2-ORD-1023,2026-01-05,T-Shirts,San Jose,Benjamin Nguyen,Consumer,Standard,23.99,10%,1,21.59
+G2-ORD-1024,2026-01-05,Hoodies,Austin,Stephanie Baker,Consumer,Standard,59.99,0.0,1,59.99
+G2-ORD-1025,2026-01-05,Jeans,Charlotte,Laura Torres,Consumer,Express,73.99,0.25,2,110.99
+G2-ORD-1026,2026-01-06,Caps,Dallas,Dorothy Hill,Consumer,Standard,24.99,0.15,1,21.24
+G2-ORD-1027,2026-01-06,Jeans,Dallas,Emma Scott,Consumer,Express,74.99,0.25,3,168.73
+G2-ORD-1028,2026-01-06,Caps,Austin,Angela King,Consumer,Standard,20.99,0.2,2,33.58
+G2-ORD-1029,2026-01-06,sneakers,Jacksonville,Christopher Campbell,Corporate,Standard,97.99,0.15,2,166.58
+G2-ORD-1030,2026-01-07,Sneakers,Jacksonville,Justin Mitchell,Consumer,Standard,94.99,0.2,3,227.98
+G2-ORD-1031,2026-01-07,T-Shirts,Columbus,Rebecca Nguyen,Consumer,Standard,27.99,0.25,3,62.98
+G2-ORD-1032,2026-01-07,T-Shirts,Dallas,George Gomez,Consumer,Standard,24.99,0.15,2,42.48
+G2-ORD-1033,2026-01-07,Hoodies,San Jose,Ronald Gomez,Consumer,Standard,59.99,0.15,1,50.99
+G2-ORD-1034,2026-01-07,T-Shirts,columbus,Stephen Allen,Consumer,Express,24.99,0.0,1,24.99
+G2-ORD-1035,2026-01-08,Jackets,Charlotte,Anna Carter,Consumer,Standard,121.99,0.2,2,195.18
+G2-ORD-1036,2026-01-08,Jeans,Jacksonville,Timothy Cruz,Home Office,Standard,71.99,0.0,1,71.99
+G2-ORD-1037,2026-01-08,Hoodies,Dallas,Pamela Evans,Consumer,Express,56.99,0.25,2,85.49
+G2-ORD-1038,2026-01-09,T-Shirts,San Jose,Nicole Phillips,Consumer,Standard,27.99,0.1,3,75.57
+G2-ORD-1039,2026-01-09,Caps,Fort Worth,Brandon Rivera,Consumer,Express,22.99,0.2,2,36.78
+G2-ORD-1040,2026-01-09,Hoodies,Austin,Jeffrey Young,Corporate,Standard,56.99,0.25,2,85.49
+G2-ORD-1041,2026-01-09,Jeans,Dallas,Anna Collins,Consumer,Standard,67.99,0.25,3,152.98
+G2-ORD-1042,2026-01-09,T-Shirts,Dallas,Amanda Wright,Consumer,Standard,27.99,0.0,1,27.99
+G2-ORD-1043,2026-01-10,Jeans,Dallas,Brandon Roberts,Consumer,Standard,70.99,0.1,1,63.89
+G2-ORD-1044,2026-01-10,Hoodies,Dallas,George Flores,Consumer,Express,59.99,0.05,1,56.99
+G2-ORD-1045,2026-01-11,Jackets,Jacksonville,Cynthia Wright,Corporate,Standard,122.99,0.1,2,221.38
+G2-ORD-1046,2026-01-11,Sneakers,San Jose,Ryan Wright,Consumer,Standard,97.99,0.15,2,166.58
+G2-ORD-1047,2026-01-12,Jackets,Dallas,Shirley Hall,Corporate,Same Day,120.99,0.0,1,120.99
+G2-ORD-1048,2026-01-12,Jackets,Jacksonville,Edward Edwards,Consumer,Standard,122.99,0.2,3,295.18
+G2-ORD-1049,2026-01-14,Hoodies,Fort Worth,Cynthia Scott,Corporate,Express,53.99,0.2,3,129.58
+G2-ORD-1050,2026-01-14,T-Shirts,Charlotte,Dorothy Nelson,Corporate,Express,27.99,0.0,1,27.99
+G2-ORD-1051,2026-01-14,Caps,Austin,Angela King,Consumer,Express,19.99,0.15,1,16.99
+G2-ORD-1052,2026-01-14,Jackets,Fort Worth,Larry Cruz,Corporate,Standard,123.99,0.2,3,297.58
+G2-ORD-1053,2026-01-15,Jeans,Columbus,Edward Baker,Corporate,Standard,70.99,0.25,2,106.49
+G2-ORD-1054,2026-01-15,Sneakers,Austin,Amy Turner,Consumer,Standard,98.99,0.15,2,168.28
+G2-ORD-1055,2026-01-15,T-Shirts,Dallas,Dorothy Adams,Consumer,Express,27.99,0.05,1,26.59
+G2-ORD-1056,2026-01-16,Caps,Dallas,Ronald Diaz,Consumer,Standard,24.99,0.2,2,39.98
+G2-ORD-1057,2026-01-16,Caps,Austin,Laura King,Home Office,Standard,24.99,0.25,2,37.49
+G2-ORD-1058,2026-01-16,Caps,Austin,Timothy Nguyen,Corporate,Standard,21.99,0.2,2,35.18
+G2-ORD-1059,2026-01-16,Caps,San Jose,Amanda Parker,Consumer,Standard,19.99,0.2,2,31.98
+G2-ORD-1060,2026-01-17,Hoodies,Jacksonville,Jacob Allen,Consumer,Standard,53.99,0.25,2,80.99
+G2-ORD-1061,2026-01-17,Hoodies,San Jose,Jonathan Young,Home Office,Standard,59.99,0.0,1,59.99
+G2-ORD-1062,2026-01-17,Sneakers,Austin,edward diaz,Corporate,Standard,97.99,0.05,1,93.09
+G2-ORD-1063,2026-01-17,Caps,Columbus,Edward Baker,Corporate,Express,22.99,0.25,3,51.73
+G2-ORD-1064,2026-01-17,Jackets,San Jose,Nicole Phillips,Consumer,Standard,123.99,0.2,2,198.38
+G2-ORD-1065,2026-01-17,Hoodies,San Francisco,Angela Flores,Home Office,Standard,54.99,0.0,1,54.99
+G2-ORD-1066,2026-01-17,Jeans,Jacksonville,Nicholas Cruz,Corporate,Standard,67.99,0.25,2,101.99
+G2-ORD-1067,2026-01-17,T-Shirts,Charlotte,Dorothy Nelson,Corporate,Standard,28.99,0.15,1,24.64
+G2-ORD-1068,2026-01-18,Jackets,Dallas,Jeffrey Gomez,Consumer,Same Day,122.99,0.05,1,116.84
+G2-ORD-1069,2026-01-18,Jackets,Fort Worth,Timothy Wright,Home Office,Same Day,124.99,0.25,3,281.23
+G2-ORD-1070,2026-01-20,Sneakers,Austin,Laura King,Home Office,Same Day,92.99,0.05,1,88.34
+G2-ORD-1071,2026-01-20,Caps,San Jose,Sharon Roberts,Corporate,Same Day,19.99,0.05,1,18.99
+G2-ORD-1072,2026-01-20,Sneakers,San Francisco,Stephanie Rivera,Corporate,Standard,94.99,0.2,2,151.98
+G2-ORD-1073,2026-01-21,Sneakers,Austin,Eric Flores,Consumer,Same Day,99.99,0.1,2,179.98
+G2-ORD-1074,2026-01-21,Jackets,Columbus,Nicholas Hill,Consumer,Express,124.99,0.25,2,187.49
+G2-ORD-1075,2026-01-22,Sneakers,Fort Worth,Scott Roberts,Corporate,Express,95.99,0.2,3,230.38
+G2-ORD-1076,2026-01-22,Hoodies,Columbus,Eric Mitchell,Consumer,Same Day,57.99,0.15,3,147.87
+G2-ORD-1077,2026-01-23,Hoodies,Austin,Ryan Campbell,Corporate,Standard,58.99,0.15,2,100.28
+G2-ORD-1078,2026-01-23,Jackets,Columbus,George Edwards,Consumer,Express,120.99,0.2,3,290.38
+G2-ORD-1079,2026-01-23,Jackets,Dallas,Rebecca Gomez,Consumer,Standard,124.99,0.1,3,337.47
+G2-ORD-1080,2026-01-24,Caps,Columbus,Sharon King,Consumer,Express,21.99,0.25,2,32.99
+G2-ORD-1081,2026-01-24,Caps,Jacksonville,Jacob Allen,Consumer,Express,$24.99,0.2,2,39.98
+G2-ORD-1082,2026-01-24,Jackets,Jacksonville,Ronald Nelson,Consumer,Standard,119.99,0.05,2,227.98
+G2-ORD-1083,2026-01-24,T-Shirts,Fort Worth,Deborah Gomez,Consumer,Express,29.99,0.2,2,47.98
+G2-ORD-1084,2026-01-24, Jeans ,Fort Worth,Katherine Diaz,Consumer,Standard,68.99,0.2,2,110.38
+G2-ORD-1085,2026-01-24,Caps,Dallas,Anna Green,Consumer,Same Day,18.99,0.1,2,34.18
+G2-ORD-1086,2026-01-24,Jackets,San Francisco,Benjamin Diaz,Consumer,Standard,122.99,0.0,2,245.98
+G2-ORD-1087,2026-01-25,Caps,Charlotte,Gary Edwards,Consumer,Express,,0.2,2,31.98
+G2-ORD-1088,2026-01-25,Jeans,Jacksonville,Ryan Scott,Consumer,Standard,71.99,0.1,2,129.58
+G2-ORD-1089,2026-01-25,T-Shirts,Charlotte,Shirley King,Consumer,Express,25.99,0.0,1,25.99
+G2-ORD-1090,2026-01-26,Jackets,Dallas,Larry Wright,Home Office,Express,120.99,0.2,3,290.38
+G2-ORD-1091,2026-01-26,T-Shirts,Dallas,Emma Scott,Consumer,Standard,25.99,0.15,2,44.18
+G2-ORD-1092,2026-01-26,Caps,Fort Worth,Cynthia Scott,Corporate,Express,17.99,0.25,2,26.99
+G2-ORD-1093,2026-01-27,Caps,Fort Worth,Brian Hill,Consumer,Same Day,20.99,0.1,1,18.89
+G2-ORD-1094,2026-01-27,Jeans,San Jose,Benjamin Phillips,Consumer,Express,71.99,0.25,3,161.98
+G2-ORD-1095,2026-01-27,Caps,San Francisco,Laura Wright,Consumer,Express,21.99,0.1,2,39.58
+G2-ORD-1096,2026-01-27,Jackets,San Jose,George Cruz,Corporate,Standard,121.99,0.1,3,329.37
+G2-ORD-1097,2026-02-01,Caps,Dallas,Scott Diaz,Home Office,Standard,18.99,0.25,2,28.49
+G2-ORD-1098,2026-02-01,Jackets,Dallas,Shirley Hall,Corporate,Standard,117.99,0.15,2,200.58
+G2-ORD-1099,2026-02-01,Caps,Columbus,Stephen Allen,Consumer,Standard,21.99,0.25,3,49.48
+G2-ORD-1100,2026-02-02,Hoodies,Fort Worth,Brandon Rivera,Consumer,Standard,54.99,0.15,3,140.22
+G2-ORD-1101,2026-02-02,Jeans,San Jose,Deborah Collins,Consumer,Standard,68.99,0.1,3,186.27
+G2-ORD-1102,2026-02-02,Jeans,San Jose,Cynthia Allen,Corporate,Standard,73.99,0.25,2,110.99
+G2-ORD-1103,2026-02-02,Jeans,Fort Worth,Timothy Wright,Home Office,Standard,72.99,0.1,1,65.69
+G2-ORD-1104,2026-02-02,Hoodies,Charlotte,Kathleen King,Home Office,Same Day,55.99,0.1,3,151.17
+G2-ORD-1105,2026-02-02,T-Shirts,Columbus,Brenda Adams,Consumer,Standard,26.99,0.0,1,26.99
+G2-ORD-1106,2026-02-03,T-Shirts,Jacksonville,Pamela Turner,Consumer,Standard,27.99,0.1,3,75.57
+G2-ORD-1859,2026-07-26,Jackets,Fort Worth,Katherine Diaz,Consumer,Standard,120.99,0.2,3,290.38
+G2-ORD-1108,02/04/2026,Hoodies,Charlotte,Anna Carter,Consumer,Standard,57.99,0.15,1,49.29
+G2-ORD-1109,2026-02-05,Sneakers,Austin,Angela King,Consumer,Express,94.99,0.1,2,170.98
+G2-ORD-1110,2026-02-05,Hoodies,Columbus,Shirley Edwards,Consumer,Same Day,52.99,0.2,3,127.18
+G2-ORD-1111,2026-02-05,Caps,Jacksonville,Amy Hill,Corporate,Same Day,22.99,0.1,2,41.38
+G2-ORD-1112,2026-02-06,T-Shirts,Columbus,Edward Baker,Corporate,Standard,25.99,0.0,2,51.98
+G2-ORD-1113,2026-02-06,Jeans,Fort Worth,Justin Flores,Corporate,Standard,72.99,0.05,2,138.68
+G2-ORD-1114,2026-02-06,Caps,Austin,Nicholas Young,Consumer,Standard,17.99,0.25,2,26.99
+G2-ORD-1115,2026-02-06,Sneakers,Fort Worth,Nicole Carter,Consumer,Standard,95.99,0.1,3,259.17
+G2-ORD-1116,2026-02-06,Caps,Jacksonville,Ronald Nelson,Consumer,Standard,22.99,0.2,3,55.18
+G2-ORD-1117,2026-02-07,Hoodies,Austin,Larry Green,Consumer,Standard,53.99,0.05,1,51.29
+G2-ORD-1118,2026-02-07,Jeans,Jacksonville,Stephanie Reyes,Home Office,Standard,69.99,0.05,2,132.98
+G2-ORD-1119,2026-02-07,Jackets,Fort Worth,Pamela Baker,Consumer,Express,123.99,0.0,2,247.98
+G2-ORD-1120,2026-02-08,Jackets,San Francisco,Shirley Torres,Consumer,Standard,121.99,,2,243.98
+G2-ORD-1851,07/24/2026,Hoodies,Dallas,Helen Turner,Consumer,Standard,52.99,0.1,2,95.38
+G2-ORD-1122,2026-02-08,Caps,Columbus,Katherine Allen,Consumer,Standard,22.99,0.05,2,43.68
+G2-ORD-1123,2026-02-09,T-Shirts,Columbus,Cynthia Baker,Consumer,Express,23.99,0.15,1,20.39
+G2-ORD-1124,2026-02-09,Caps,Dallas,Samantha Baker,Home Office,Standard,17.99,0.2,2,28.78
+G2-ORD-1125,2026-02-09,Hoodies,San Jose,Scott Carter,Consumer,Standard,54.99,0.1,2,98.98
+G2-ORD-1126,2026-02-09,Jackets,Fort Worth,Christopher Flores,Corporate,Standard,118.99,0.05,2,226.08
+G2-ORD-1127,2026-02-10,Caps,San Jose,Deborah Collins,Consumer,Standard,21.99,0.25,2,32.99
+G2-ORD-1128,2026-02-10,Jeans,Jacksonville,Stephanie Reyes,Home Office,Standard,71.99,0.05,1,68.39
+G2-ORD-1129,2026-02-10,Hoodies,Fort Worth,Shirley Roberts,Corporate,Standard,55.99,0.15,2,95.18
+G2-ORD-1130,2026-02-10,Jackets,Austin,Stephanie Cruz,Consumer,Same Day,121.99,0.1,3,329.37
+G2-ORD-1131,2026-02-11,Jeans,Dallas,Pamela Evans,Consumer,Standard,71.99,0.25,3,161.98
+G2-ORD-1132,2026-02-11,Sneakers,Charlotte,Helen Diaz,Corporate,Standard,97.99,0.25,2,146.99
+G2-ORD-1133,2026-02-11,Jackets,Austin,Brenda Young,Home Office,Standard,118.99,0.25,2,178.49
+G2-ORD-1134,2026-02-12,Hoodies,Fort Worth,Amanda Carter,Home Office,Standard,56.99,0.25,2,85.49
+G2-ORD-1135,2026-02-12,T-Shirts,Jacksonville,Samantha Parker,Consumer,Express,24.99,0.1,1,22.49
+G2-ORD-1136,2026-02-12,Jackets,Columbus,Rebecca Nguyen,Consumer,Standard,119.99,0.0,1,119.99
+G2-ORD-1137,2026-02-12,Sneakers,Columbus,Nicole Edwards,Corporate,Standard,93.99,0%,1,93.99
+G2-ORD-1138,2026-02-12,Hoodies,Charlotte,Shirley King,Consumer,Same Day,55.99,0.2,2,89.58
+G2-ORD-1139,2026-02-12,Sneakers,Austin,Brenda Carter,Consumer,Same Day,95.99,0.05,2,182.38
+G2-ORD-1140,2026-02-13,Jackets,Columbus,Angela Wright,Consumer,Standard,122.99,0.15,2,209.08
+G2-ORD-1141,02/13/2026,Caps,Charlotte,Timothy Turner,Corporate,Standard,19.99,0.1,2,35.98
+G2-ORD-1142,2026-02-14,Hoodies,Jacksonville,Anna Hill,Home Office,Same Day,57.99,0.2,3,139.18
+G2-ORD-1143,2026-02-14,Hoodies,Dallas,Emma Mitchell,Corporate,Standard,55.99,0.1,2,100.78
+G2-ORD-1144,2026-02-14,Jeans,Charlotte,Dorothy Scott,Consumer,Standard,74.99,0.1,3,202.47
+G2-ORD-1145,2026-02-14,T-Shirts,Dallas,Scott Rivera,Corporate,Standard,25.99,0.25,3,58.48
+G2-ORD-1146,2026-02-14,Caps,Columbus,Sharon King,Consumer,Standard,18.99,0.0,1,18.99
+G2-ORD-1147,2026-02-14,Hoodies,Austin,Timothy Nguyen,Corporate,Standard,59.99,0.1,2,107.98
+G2-ORD-1148,2026-02-15,Jackets,Fort Worth,Justin Flores,Corporate,Express,123.99,0.1,1,111.59
+G2-ORD-1149,2026-02-15,Hoodies,Fort Worth,Timothy Wright,Home Office,Same Day,52.99,0.2,3,127.18
+G2-ORD-1150,2026-02-15,Caps,Austin,Jacob Scott,Corporate,Express,18.99,0.2,2,30.38
+G2-ORD-1151,2026-02-15,Jackets,San Jose,Nicole Rivera,Consumer,Standard,122.99,0.1,1,110.69
+G2-ORD-1152,2026-02-15,Sneakers,Jacksonville,Pamela Scott,Corporate,Standard,95.99,0.25,3,215.98
+G2-ORD-1153,2026-02-16,Caps,San Francisco,Stephanie Rivera,Corporate,Express,19.99,0.0,1,19.99
+G2-ORD-1154,2026-02-16,Jackets,Dallas,Timothy Campbell,Consumer,Express,120.99,0.25,3,272.23
+G2-ORD-1155,2026-02-16,T-Shirts,Fort Worth,Larry Cruz,Corporate,Standard,25.99,0.25,2,38.99
+G2-ORD-1156,2026-02-16,Jeans,San Jose,George Cruz,,Standard,71.99,0.0,1,71.99
+G2-ORD-1157,2026-02-16,Jackets,Jacksonville,Jacob Hill,Consumer,Same Day,121.99,0.1,2,219.58
+G2-ORD-1158,2026-02-17,Hoodies,San Jose,Benjamin Hall,Consumer,Express,59.99,0.05,1,56.99
+G2-ORD-1159,2026-02-17,Sneakers,Columbus,Nicholas Hill,Consumer,Standard,99.99,0.2,3,239.98
+G2-ORD-1761,2026-07-08,Caps,Austin,Timothy Nguyen,Corporate,Standard,17.99,0.1,1,16.19
+G2-ORD-1161,2026-02-18,Caps,Dallas,Amy Phillips,Home Office,Standard,19.99,0.05,1,18.99
+G2-ORD-1162,2026-02-18,Jeans,Dallas,Anna Collins,Consumer,Standard,72.99,0.15,3,186.12
+G2-ORD-1163,2026-02-18,Jeans, Austin ,Timothy Nguyen,Corporate,Standard,68.99,0.2,3,165.58
+G2-ORD-1164,2026-02-18,Hoodies,Fort Worth,Cynthia Scott,Corporate,Standard,53.99,0.0,2,107.98
+G2-ORD-1165,2026-02-18,Jackets,Dallas,Amy Phillips,Home Office,Express,121.99,0.0,1,121.99
+G2-ORD-1166,2026-02-18,T-Shirts,,Emma Scott,Consumer,Express,25.99,0.15,3,66.27
+G2-ORD-1167,2026-02-18,Hoodies,San Francisco,Laura Allen,Home Office,Standard,58.99,0.25,2,88.49
+G2-ORD-1168,2026-02-18,T-Shirts,San Jose,Nicole Phillips,Consumer,Express,22.99,0.15,2,39.08
+G2-ORD-1169,2026-02-19,Jackets,San Jose,George Cruz,Corporate,Standard,123.99,0.2,3,297.58
+G2-ORD-1170,2026-02-19,Caps,San Jose,Ronald Wright,Consumer,Express,21.99,0.15,1,18.69
+G2-ORD-1171,2026-02-19,Caps,Dallas,Timothy Nelson,Consumer,Standard,19.99,0.0,1,19.99
+G2-ORD-1172,2026-02-19,T-Shirts,Jacksonville,Larry Baker,Consumer,Express,25.99,0.1,2,46.78
+G2-ORD-1173,2026-02-19,Jeans,Dallas,Gary Evans,Consumer,Same Day,70.99,0.25,2,106.49
+G2-ORD-1174,2026-02-19,Hoodies,Dallas,Anna Collins,Consumer,Standard,57.99,0.0,2,115.98
+G2-ORD-1175,2026-02-20,T-Shirts,San Francisco,Angela Flores,Home Office,Standard,25.99,0.0,1,25.99
+G2-ORD-1176,2026-02-20,Jeans,Dallas,George Allen,Consumer,Express,69.99,0.15,2,118.98
+G2-ORD-1177,2026-02-21,Hoodies,Dallas,Angela Nelson,Corporate,Same Day,53.99,0.05,1,51.29
+G2-ORD-1178,2026-02-21,T-Shirts,Fort Worth,Ryan Torres,Home Office,Standard,24.99,0.2,2,39.98
+G2-ORD-1179,2026-02-21,Caps,Dallas,Sharon Carter,Consumer,Same Day,22.99,0.1,3,62.07
+G2-ORD-1180,2026-02-21,Jackets,Charlotte,Benjamin Gomez,Consumer,Standard,123.99,0.0,1,123.99
+G2-ORD-1181,2026-02-21,Hoodies,San Francisco,Benjamin Roberts,Consumer,Standard,56.99,0.2,3,136.78
+G2-ORD-1182,2026-02-21,Jackets,Dallas,Shirley Hall,Corporate,Standard,121.99,0.25,2,182.99
+G2-ORD-1183,2026-02-22,Caps,San Francisco,Benjamin Diaz,Consumer,Standard,,0.2,2,33.58
+G2-ORD-1184,2026-02-22,Hoodies,Austin,Stephanie Parker,Home Office,Standard,58.99,0.2,3,141.58
+G2-ORD-1185,2026-02-22,Caps,Charlotte,Dorothy Nelson,Corporate,Same Day,20.99,0.05,1,19.94
+G2-ORD-1186,2026-02-22,Jackets,San Jose,Nicole Rivera,Consumer,Standard,122.99,0.2,2,196.78
+G2-ORD-1187,2026-02-22,Sneakers,Charlotte,Samantha Turner,Corporate,Standard,97.99,0.25,3,220.48
+G2-ORD-1188,2026-02-22,Jackets,Austin,Jeffrey Young,Corporate,Same Day,120.99,0.15,3,308.52
+G2-ORD-1189,2026-02-22,Hoodies,Dallas,Amy Rivera,Consumer,Express,55.99,0.15,2,95.18
+G2-ORD-1190,2026-02-22,Hoodies,Columbus,Edward Allen,Corporate,Same Day,56.99,0.2,2,91.18
+G2-ORD-1191,2026-02-22,Sneakers,San Jose,Benjamin Nguyen,Consumer,Standard,98.99,0.1,1,89.09
+G2-ORD-1192,2026-02-22,Jeans,San Francisco,Stephanie Rivera,Corporate,Same Day,72.99,0.05,2,138.68
+G2-ORD-1193,2026-02-23,Hoodies,Columbus,Laura Cruz,Corporate,Standard,58.99,0.15,2,100.28
+G2-ORD-1194,2026-02-23,Jackets,Austin,Angela King,Consumer,Standard,119.99,0.15,2,203.98
+G2-ORD-1195,2026-02-23,T-Shirts,Austin,Ryan Green,Home Office,Standard,$23.99,0.1,2,43.18
+G2-ORD-1196,2026-02-24,Sneakers,Fort Worth,Edward Gomez,Corporate,Same Day,94.99,0.25,3,213.73
+G2-ORD-1197,2026-02-25,Hoodies,Fort Worth,Larry Reyes,Corporate,Standard,58.99,0.1,1,53.09
+G2-ORD-1198,2026-02-25,Caps,Dallas,Angela Baker,Consumer,Express,24.99,0.05,2,47.48
+G2-ORD-1199,2026-02-25,Sneakers,Columbus,Edward Allen,Corporate,Standard,96.99,20%,2,155.18
+G2-ORD-1200,2026-02-25,Sneakers,Charlotte,Gary Edwards,Consumer,Express,92.99,0.2,3,223.18
+G2-ORD-1201,2026-02-25,Hoodies,Dallas,George Gomez,Consumer,Standard,53.99,0.15,2,91.78
+G2-ORD-1202,2026-02-25,Hoodies,Dallas,Brandon Roberts,Consumer,Standard,57.99,0.0,1,57.99
+G2-ORD-1203,2026-02-25,Caps,Austin,Nicholas Young,Consumer,Standard,17.99,0.25,2,26.99
+G2-ORD-1204,2026-02-26,Hoodies,Dallas,Edward Hall,Corporate,Same Day,57.99,0.0,1,57.99
+G2-ORD-1205,2026-02-26,Hoodies,San Francisco,eric torres,Consumer,Standard,58.99,0.2,2,94.38
+G2-ORD-1206,2026-02-26,Caps,Jacksonville,Ronald Nelson,Consumer,Express,19.99,0.0,1,19.99
+G2-ORD-1207,2026-02-26,Hoodies,San Francisco,Laura Allen,Home Office,Express,52.99,0.2,2,84.78
+G2-ORD-1208,2026-02-27,Jeans,Austin,Nicholas Young,Consumer,Express,69.99,0.15,2,118.98
+G2-ORD-1209,2026-02-27,Caps,San Jose,Anna Phillips,Corporate,Standard,20.99,0.15,3,53.52
+G2-ORD-1210,2026-02-27,Caps,Dallas,Samantha Baker,Home Office,Standard,17.99,0.15,2,30.58
+G2-ORD-1211,2026-02-27,Caps,Fort Worth,Dorothy Campbell,Home Office,Same Day,23.99,0.25,3,53.98
+G2-ORD-1212,2026-02-27,Caps,,Shirley King,Consumer,Standard,19.99,0.0,1,19.99
+G2-ORD-1061,2026-01-17,Hoodies,San Jose,Jonathan Young,Home Office,Standard,59.99,0.0,1,59.99
+G2-ORD-1214,2026-02-28,T-Shirts,Columbus,Shirley Young,Consumer,Express,25.99,0.1,1,23.39
+G2-ORD-1215,2026-03-01,Jeans,San Francisco,Angela Flores,Home Office,Standard,74.99,0.2,2,119.98
+G2-ORD-1216,2026-03-01,Hoodies,San Francisco,Angela Flores,Home Office,Standard,59.99,0.1,2,107.98
+G2-ORD-1217,2026-03-01,T-Shirts,San Jose,Scott Turner,Consumer,Standard,28.99,0.15,1,24.64
+G2-ORD-1218,2026-03-01,Hoodies,San Francisco,Brian Cruz,Home Office,Standard,53.99,0.15,3,137.67
+G2-ORD-1219,2026-03-01,T-Shirts,Dallas,Amy Rivera,Consumer,Standard,28.99,0.2,3,69.58
+G2-ORD-1220,2026-03-02,Jeans,Dallas,Timothy Campbell,Consumer,Same Day,71.99,0.15,2,122.38
+G2-ORD-1221,2026-03-02,Jackets,Dallas,Dorothy Adams,Consumer,Standard,117.99,0.0,2,235.98
+G2-ORD-1222,2026-03-02,Caps,San Francisco,Laura Allen,Home Office,Express,24.99,0.0,1,24.99
+G2-ORD-1223,2026-03-02,Jeans,Dallas,Shirley Hall,Corporate,Standard,70.99,0.05,1,67.44
+G2-ORD-1224,2026-03-02,Caps,Dallas,Brandon Nguyen,Consumer,Standard,18.99,0.15,2,32.28
+G2-ORD-1225,2026-03-02,Caps,Columbus,Shirley Edwards,Consumer,Standard,17.99,0.25,2,26.99
+G2-ORD-1226,2026-03-03,Sneakers,San Jose,Nicole Phillips,Consumer,Standard,95.99,0.15,1,81.59
+G2-ORD-1227,2026-03-03,Jeans,Dallas,Emma Scott,Consumer,Standard,69.99,0.15,2,118.98
+G2-ORD-1228,2026-03-03,Caps,San Jose,Benjamin Phillips,Consumer,Standard,21.99,0.2,3,52.78
+G2-ORD-1229,2026-03-04,Caps,Fort Worth,Amanda Carter,Home Office,Standard,24.99,0.1,3,67.47
+G2-ORD-1230,2026-03-04,Hoodies,Dallas,George Scott,Corporate,Express,55.99,0.1,2,100.78
+G2-ORD-1231,2026-03-04,Hoodies,Austin,Stephanie Baker,Consumer,Standard,53.99,0.2,3,129.58
+G2-ORD-1232,2026-03-04,Sneakers,Austin, Brenda Carter ,Consumer,Standard,94.99,0.05,1,90.24
+G2-ORD-1233,2026-03-05,T-Shirts,Jacksonville,Pamela Turner,Consumer,Express,24.99,0.15,1,21.24
+G2-ORD-1234,2026-03-05,Hoodies,San Jose,Amy Collins,Home Office,Standard,52.99,0.25,2,79.49
+G2-ORD-1235,2026-03-05,Jackets,Jacksonville,Pamela Turner,Consumer,Express,123.99,0.05,1,117.79
+G2-ORD-1236,2026-03-05,Caps,Dallas,Brian Reyes,Corporate,Standard,17.99,0.25,2,26.99
+G2-ORD-1237,2026-03-05,Jeans,San Francisco,Benjamin Torres,Consumer,Express,69.99,0.2,3,167.98
+G2-ORD-1238,2026-03-06,Jeans,Dallas,Brandon Green,Consumer,Standard,70.99,0.15,2,120.68
+G2-ORD-1239,2026-03-06,Jackets,Fort Worth,Pamela Baker,Consumer,Express,118.99,0.1,3,321.27
+G2-ORD-1240,2026-03-06,T-Shirts,Charlotte,Timothy Turner,Corporate,Express,27.99,0.1,2,50.38
+G2-ORD-1241,2026-03-06,Sneakers,Charlotte,Nicole Baker,Consumer,Same Day,93.99,0.2,2,150.38
+G2-ORD-1242,2026-03-07,T-Shirts,Columbus,Edward Carter,Home Office,Express,22.99,0.15,2,39.08
+G2-ORD-1243,2026-03-07,Hoodies,Fort Worth,Amanda Carter,Home Office,Same Day,56.99,0.1,2,102.58
+G2-ORD-1244,2026-03-07,Sneakers,Columbus,Brenda Adams,Consumer,Standard,94.99,0.05,1,90.24
+G2-ORD-1245,2026-03-07,Jeans,Austin,Laura Flores,Consumer,Express,68.99,0.15,1,58.64
+G2-ORD-1246,2026-03-07,Caps,San Jose,Stephen Green,Corporate,Standard,22.99,0.1,2,41.38
+G2-ORD-1247,2026-03-07,Caps,Austin,Larry Green,Consumer,Express,21.99,0.25,3,49.48
+G2-ORD-1248,2026-03-07,Caps,San Jose,Benjamin Phillips,Consumer,Express,19.99,0.25,2,29.99
+G2-ORD-1249,2026-03-08,Jackets,Dallas,Stephen Young,Consumer,Express,118.99,0.0,1,118.99
+G2-ORD-1250,2026-03-08,T-Shirts,San Jose,George Cruz,Corporate,Standard,29.99,0.1,3,80.97
+G2-ORD-1251,2026-03-08,T-Shirts,Dallas,Angela Nelson,Corporate,Express,26.99,0.0,2,53.98
+G2-ORD-1252,2026-03-08,Hoodies,San Francisco,Ronald Scott,Consumer,Standard,52.99,0.1,3,143.07
+G2-ORD-1253,2026-03-08,Sneakers,San Jose,Deborah Collins,Consumer,Standard,99.99,0.05,2,189.98
+G2-ORD-1254,2026-03-09,Jeans,Fort Worth,Jacob Parker,Corporate,Standard,69.99,0.25,3,157.48
+G2-ORD-1255,2026-03-09,T-Shirts,Jacksonville,Justin Cruz,Consumer,Standard,29.99,0.0,1,29.99
+G2-ORD-1256,2026-03-09,Hoodies,Austin,edward diaz,Corporate,Standard,58.99,0.15,2,100.28
+G2-ORD-1257,2026-03-09,Sneakers,Austin,Angela King,Consumer,Express,99.99,0.05,1,94.99
+G2-ORD-1258,2026-03-09,Jackets,Jacksonville,Edward Mitchell,Corporate,Standard,119.99,0.2,2,191.98
+G2-ORD-1259,2026-03-09,Jeans,Dallas,Scott Rivera,Corporate,Same Day,67.99,0.15,2,115.58
+G2-ORD-1260,2026-03-09,Jeans,Austin,Joshua Nguyen,Consumer,Express,70.99,0.0,1,70.99
+G2-ORD-1261,2026-03-09,Sneakers,Columbus,George Edwards,Consumer,Standard,98.99,0.1,2,178.18
+G2-ORD-1262,2026-03-09,Caps,Dallas,Rebecca Mitchell,Consumer,Standard,18.99,0.0,1,18.99
+G2-ORD-1263,03/10/2026,Jeans,Dallas,Dorothy Hill,Consumer,Standard,72.99,0.0,2,145.98
+G2-ORD-1264,2026-03-10,Jeans,Dallas,Brandon Nguyen,Consumer,Standard,69.99,0.0,1,69.99
+G2-ORD-1265,2026-03-10,Hoodies,Fort Worth,Brandon Rivera,Consumer,Express,58.99,0.1,2,106.18
+G2-ORD-1266,2026-03-10,Caps,San Jose,Stephen Green,Corporate,Standard,18.99,0.25,3,42.73
+G2-ORD-1267,2026-03-10,T-Shirts,Austin,Brian Baker,Home Office,Standard,23.99,0.15,3,61.17
+G2-ORD-1268,2026-03-11,Caps,San Jose,George Cruz,Corporate,Standard,21.99,0.05,1,20.89
+G2-ORD-1269,2026-03-11,Sneakers,Charlotte,Dorothy Scott,Consumer,Standard,99.99,,2,199.98
+G2-ORD-1270,2026-03-11,Sneakers,San Jose,Laura Diaz,Consumer,Standard,97.99,0.2,2,156.78
+G2-ORD-1271,2026-03-11,Caps,San Francisco,Jonathan Baker,Corporate,Standard,20.99,0.15,2,35.68
+G2-ORD-1272,2026-03-12,Caps,Jacksonville,Justin Cruz,Consumer,Standard,17.99,0.15,1,15.29
+G2-ORD-1273,2026-03-12,T-Shirts,Dallas,Stephen Young,Consumer,Standard,27.99,0.15,3,71.37
+G2-ORD-1274,2026-03-12,Hoodies,Dallas,Gary Evans,Consumer,Express,55.99,0.2,2,89.58
+G2-ORD-1275,2026-03-12,Caps,Charlotte,Gary Edwards,Consumer,Express,24.99,0.0,1,24.99
+G2-ORD-1276,2026-03-12,Sneakers,San Jose,Laura Diaz,Consumer,Same Day,95.99,0.15,2,163.18
+G2-ORD-1277,2026-03-12,T-Shirts,Fort Worth,Deborah Gomez,Consumer,Express,29.99,0.25,2,44.99
+G2-ORD-1278,2026-03-13,Jeans,San Jose,Christopher Nguyen,Consumer,Standard,74.99,0.05,1,71.24
+G2-ORD-1279,2026-03-14,Sneakers,Jacksonville,Pamela Turner,Consumer,Standard,92.99,0.2,2,148.78
+G2-ORD-1280,2026-03-14,Jeans,Dallas,Jonathan Carter,Corporate,Standard,74.99,0.15,1,63.74
+G2-ORD-1281,2026-03-14,Jeans,Dallas,Anna Green,Consumer,Standard,72.99,0.1,1,65.69
+G2-ORD-1282,2026-03-15,Sneakers,Columbus,Stephanie Nelson,Consumer,Express,93.99,0.05,1,89.29
+G2-ORD-1283,2026-03-15,Sneakers,Jacksonville,Edward Edwards,Consumer,Express,99.99,0.05,1,94.99
+G2-ORD-1284,2026-03-15,Jeans,Columbus,Dorothy Torres,Corporate,Standard,68.99,0.1,2,124.18
+G2-ORD-1285,2026-03-15,Jeans,Charlotte,Scott Campbell,Consumer,Standard,67.99,0.2,3,163.18
+G2-ORD-1286,2026-03-15,Jeans,San Jose,Nicole Phillips,Consumer,Standard,73.99,0.25,2,110.99
+G2-ORD-1287,2026-03-15,Jackets,Fort Worth,Timothy Wright,Home Office,Same Day,118.99,0.25,3,267.73
+G2-ORD-1288,2026-03-16,Caps,Dallas,Timothy Gomez,Consumer,Same Day,20.99,0.25,2,31.49
+G2-ORD-1289,2026-03-16,Sneakers,Dallas,Katherine Carter,Consumer,Same Day,98.99,0.15,3,252.42
+G2-ORD-1290,2026-03-16,Hoodies,Jacksonville,Justin Mitchell,Consumer,Same Day,57.99,0.05,1,55.09
+G2-ORD-1291,2026-03-16,Jackets,Dallas,Scott Diaz,Home Office,Express,117.99,0.2,2,188.78
+G2-ORD-1292,2026-03-16,Hoodies,San Jose,Shirley Phillips,Consumer,Standard,56.99,0.25,2,85.49
+G2-ORD-1293,2026-03-16,Jackets,Fort Worth,Timothy Wright,Home Office,Same Day,121.99,0.0,1,121.99
+G2-ORD-1294,2026-03-16,Jeans,Austin,George Diaz,Corporate,Standard,67.99,0.0,2,135.98
+G2-ORD-1295,2026-03-16,Jackets,Austin,Jonathan Collins,Consumer,Express,119.99,0.05,1,113.99
+G2-ORD-1296,2026-03-17,Jackets,Dallas,Amanda Wright,Consumer,Express,$124.99,0.2,3,299.98
+G2-ORD-1297,2026-03-17,Jackets,San Jose,George Young,,Same Day,119.99,0.0,2,239.98
+G2-ORD-1298,2026-03-17,T-Shirts,Columbus,Gary Allen,Consumer,Standard,26.99,0.15,2,45.88
+G2-ORD-1299,2026-03-17,Hoodies,Dallas,Rebecca Cruz,Corporate,Standard,54.99,0.25,3,123.73
+G2-ORD-1300,2026-03-18,T-Shirts,Charlotte,Benjamin Gomez,Consumer,Same Day,27.99,0.25,2,41.99
+G2-ORD-1301,2026-03-18,T-Shirts,San Francisco,Anna Allen,Corporate,Standard,28.99,0.1,2,52.18
+G2-ORD-1302,2026-03-18,Hoodies,Austin,Ryan Campbell,Corporate,Standard,59.99,0.1,3,161.97
+G2-ORD-1303,2026-03-18,Sneakers,Dallas,Kathleen Allen,Consumer,Standard,93.99,0.1,3,253.77
+G2-ORD-1304,2026-03-19,Caps,Columbus,Deborah Baker,Home Office,Express,23.99,0.15,2,40.78
+G2-ORD-1305,2026-03-20,T-Shirts,Dallas,Brandon Green,Consumer,Standard,29.99,0.05,1,28.49
+G2-ORD-1306,2026-03-20, Caps,Columbus,Deborah Baker,,Standard,20.99,0.15,1,17.84
+G2-ORD-1307,2026-03-20,Jeans,Dallas,Helen Hall,Consumer,Standard,67.99,0.1,2,122.38
+G2-ORD-1308,2026-03-20,Jeans,Jacksonville, Brenda Reyes ,Home Office,Same Day,68.99,0.25,2,103.49
+G2-ORD-1309,2026-03-21,Jeans,Austin,Laura King,Home Office,Standard,72.99,0.15,2,124.08
+G2-ORD-1310,2026-03-21,Sneakers,Dallas,Sharon Carter,Consumer,Express,92.99,0.0,1,92.99
+G2-ORD-1311,2026-03-21,T-Shirts,Dallas,Katherine Carter,Consumer,Express,26.99,0.25,2,40.49
+G2-ORD-1312,2026-03-21,Sneakers,San Jose,Anna Phillips,Corporate,Standard,92.99,0.2,2,148.78
+G2-ORD-1313,2026-03-21,Hoodies,San Jose,Joshua Cruz,Consumer,Express,53.99,0.15,2,91.78
+G2-ORD-1314,2026-03-21,Jackets,Charlotte,Dorothy Scott,Consumer,Same Day,121.99,0.25,2,182.99
+G2-ORD-1315,2026-03-21,Hoodies,Dallas,Timothy Gomez,Consumer,Standard,55.99,0.0,1,55.99
+G2-ORD-1316,2026-03-22,Jeans,San Jose,Angela Torres,Consumer,Standard,68.99,0.0,1,68.99
+G2-ORD-1317,2026-03-22,Jeans,Charlotte,Brian Flores,Consumer,Standard,74.99,0.0,1,74.99
+G2-ORD-1318,2026-03-22,Caps,Dallas,Brandon Mitchell,Corporate,Standard,18.99,0.15,2,32.28
+G2-ORD-1319,2026-03-22,Jackets,San Francisco,Anna Reyes,Corporate,Standard,123.99,0.05,1,117.79
+G2-ORD-1320,2026-03-22,Sneakers,Dallas,Christopher Gomez,Home Office,Express,94.99,,2,151.98
+G2-ORD-1321,2026-03-22,hoodies,Austin,Laura Flores,Consumer,Same Day,52.99,0.2,3,127.18
+G2-ORD-1322,2026-03-23,Sneakers,Columbus,Shirley Young,Consumer,Same Day,97.99,0.1,3,264.57
+G2-ORD-1323,2026-03-23,Jackets,Dallas,Christopher Gomez,Home Office,Same Day,121.99,0.2,2,195.18
+G2-ORD-1324,2026-03-23,Jeans,Dallas,Brandon Nguyen,Consumer,Standard,72.99,0.2,3,175.18
+G2-ORD-1325,2026-03-23,Jackets,San Jose,Anna Phillips,Corporate,Same Day,117.99,0.05,2,224.18
+G2-ORD-1326,2026-03-24,Jeans,Dallas,Stephen Young,Consumer,Standard,72.99,0.25,2,109.49
+G2-ORD-1327,2026-03-24,Hoodies,Fort Worth,Scott Roberts,Corporate,Standard,59.99,0.15,3,152.97
+G2-ORD-1328,2026-03-24,Hoodies,Austin,Joshua Nguyen,Consumer,Standard,57.99,0.15,2,98.58
+G2-ORD-1329,2026-03-24,Hoodies,Jacksonville,Scott Reyes,Corporate,Standard,54.99,0.2,2,87.98
+G2-ORD-1330,2026-03-24,Jackets,Dallas,Brandon Nguyen,Consumer,Express,124.99,0.15,2,212.48
+G2-ORD-1331,2026-03-24,Caps,Dallas,Brandon Green,Consumer,Express,17.99,0.1,3,48.57
+G2-ORD-1332,2026-03-24,Jackets,Dallas,Kathleen Allen,Consumer,Standard,124.99,0.2,2,199.98
+G2-ORD-1333,2026-03-24,Jackets,Dallas,Brandon Green,Consumer,Express,118.99,0.15,3,303.42
+G2-ORD-1334,2026-03-24,Jeans,Charlotte,Helen Diaz,Corporate,Standard,68.99,0.25,2,103.49
+G2-ORD-1335,2026-03-24,Caps,Austin,Joshua Nguyen,Consumer,Express,19.99,0.15,1,16.99
+G2-ORD-1336,2026-03-24,Sneakers,Charlotte,Justin Campbell,Consumer,Standard,95.99,0.25,3,215.98
+G2-ORD-1337,2026-03-25,T-Shirts,San Jose,Ronald Gomez,Consumer,Standard,28.99,0.25,2,43.49
+G2-ORD-1338,2026-03-25,Jeans,Fort Worth,Ryan Torres,Home Office,Express,69.99,0.2,2,111.98
+G2-ORD-1339,2026-03-25,Jeans,Charlotte,Scott Campbell,Consumer,Standard,74.99,0.0,1,74.99
+G2-ORD-1340,2026-03-25,Sneakers,Columbus,Shirley Edwards,Consumer,Standard,94.99,0.0,1,94.99
+G2-ORD-1341,2026-03-26,T-Shirts,Dallas,Amy Phillips,Home Office,Same Day,29.99,0.25,2,44.99
+G2-ORD-1342,2026-03-26,Hoodies,Jacksonville,Scott King,Consumer,Same Day,56.99,0.2,3,136.78
+G2-ORD-1343,2026-03-26,T-Shirts,Fort Worth,Nicole Carter,Consumer,Standard,28.99,0.25,3,65.23
+G2-ORD-1344,2026-03-27,Jeans,San Jose,Stephen Diaz,Corporate,Same Day,69.99,0.2,2,111.98
+G2-ORD-1345,2026-03-27,Jeans,San Francisco,Brian Cruz,,Express,71.99,0.25,2,107.99
+G2-ORD-1346,2026-03-27,Sneakers,Jacksonville,Ryan Scott,Consumer,Express,$92.99,0.25,2,139.49
+G2-ORD-1347,2026-03-27,Sneakers,San Jose,Cynthia Allen,Corporate,Standard,94.99,0.1,2,170.98
+G2-ORD-1348,2026-03-28,Sneakers,San Jose,George Hall,Consumer,Standard,96.99,0.1,2,174.58
+G2-ORD-1349,2026-03-28,Hoodies,Dallas,Ronald Hall,Consumer,Standard,57.99,0.05,1,55.09
+G2-ORD-1350,2026-03-28,T-Shirts,Dallas,Anna Collins,Consumer,Standard,28.99,0.15,2,49.28
+G2-ORD-1351,2026-03-28,T-Shirts,Dallas,Ronald Diaz,Consumer,Standard,24.99,0.0,2,49.98
+G2-ORD-1352,2026-04-01,T-Shirts,Columbus,Cynthia Baker,Consumer,Standard,26.99,0.15,1,22.94
+G2-ORD-1353,2026-04-01,T-Shirts,Jacksonville,Pamela Scott,Corporate,Standard,29.99,0.0,1,29.99
+G2-ORD-1354,2026-04-01,Jeans,Fort Worth,Edward Gomez,Corporate,Express,74.99,0.25,2,112.49
+G2-ORD-1355,2026-04-01,Hoodies,Jacksonville,Nicholas Rivera,Consumer,Standard,55.99,0.1,2,100.78
+G2-ORD-1356,2026-04-01,Caps,San Jose,Christopher Nguyen,Consumer,Standard,17.99,0.05,1,17.09
+G2-ORD-1357,2026-04-01,Jeans,Dallas,Jonathan Carter,Corporate,Standard,72.99,0.2,3,175.18
+G2-ORD-1358,2026-04-01,Jeans,San Jose,George Hall,Consumer,Standard,71.99,0.15,2,122.38
+G2-ORD-1359,2026-04-01, Caps,San Francisco,Laura Allen,Home Office,Standard,22.99,0.15,2,39.08
+G2-ORD-1360,2026-04-01,Sneakers,San Jose,Scott Baker,Consumer,Standard,98.99,0.15,2,168.28
+G2-ORD-1361,2026-04-01,Sneakers,Jacksonville,Pamela Turner,Consumer,Standard,95.99,0.15,2,163.18
+G2-ORD-1362,2026-04-01,T-Shirts,Columbus,Edward Carter,Home Office,Same Day,23.99,0.25,2,35.99
+G2-ORD-1363,2026-04-01,Sneakers,Charlotte,Jeffrey Diaz,Consumer,Same Day,95.99,0.2,3,230.38
+G2-ORD-1364,2026-04-01,Hoodies,Jacksonville,Amy Hill,Corporate,Standard,59.99,0.05,1,56.99
+G2-ORD-1365,2026-04-03,T-Shirts,Charlotte,Benjamin Gomez,Consumer,Express,24.99,0.2,2,39.98
+G2-ORD-1366,2026-04-03,Caps,Charlotte,Jeffrey Carter,Consumer,Express,17.99,0.15,3,45.87
+G2-ORD-1367,2026-04-03,T-Shirts,Fort Worth,Joshua King,Home Office,Standard,28.99,0.2,2,46.38
+G2-ORD-1368,2026-04-04,Caps,San Jose,Amanda Parker,Consumer,Standard,24.99,0.05,2,47.48
+G2-ORD-1369,2026-04-04,Jackets,Columbus,Edward Allen,Corporate,Express,122.99,0.15,2,209.08
+G2-ORD-1370,2026-04-05,Jeans,Dallas,Amy Phillips,Home Office,Same Day,68.99,0.25,3,155.23
+G2-ORD-1371,2026-04-05,Jackets,Dallas,Anna Collins,Consumer,Express,118.99,0.05,1,113.04
+G2-ORD-1372,2026-04-05,Jackets,Charlotte,Benjamin Gomez,Consumer,Standard,122.99,0.1,2,221.38
+G2-ORD-1373,2026-04-05,Jeans,Dallas,Angela Nelson,Corporate,Standard,67.99,0.05,1,64.59
+G2-ORD-1374,2026-04-05,Jackets,Austin,Joshua Scott,Consumer,Standard,119.99,0.15,2,203.98
+G2-ORD-1375,2026-04-05,T-Shirts,Jacksonville,Timothy Cruz,Home Office,Standard,27.99,0.05,1,26.59
+G2-ORD-1376,2026-04-06,Hoodies,Dallas,Timothy Campbell,Consumer,Standard,52.99,0.05,1,50.34
+G2-ORD-1377,2026-04-06,Jackets,San Jose,Angela Torres,Consumer,Standard,120.99,0.2,3,290.38
+G2-ORD-1378,04/06/2026,Hoodies,San Francisco,Stephanie Rivera,Corporate,Express,54.99,0.25,2,82.49
+G2-ORD-1379,2026-04-07,Jeans,San Jose,Scott Baker,Consumer,Standard,73.99,0.0,2,147.98
+G2-ORD-1380,2026-04-07,Hoodies,Dallas,Larry Evans,Consumer,Express,54.99,0.0,1,54.99
+G2-ORD-1381,2026-04-08,T-Shirts,,Amy Gomez,Home Office,Express,24.99,0.15,1,21.24
+G2-ORD-1382,2026-04-08,Hoodies,Jacksonville,Justin Mitchell,Consumer,Same Day,57.99,0.05,1,55.09
+G2-ORD-1383,2026-04-08,Sneakers,Dallas,Brian Young,Home Office,Express,97.99,0.0,1,97.99
+G2-ORD-1384,2026-04-08,Caps,Charlotte,Gary Edwards,Consumer,Standard,23.99,0.1,2,43.18
+G2-ORD-1385,2026-04-09,Sneakers,Jacksonville,Helen Evans,Corporate,Same Day,97.99,0.15,2,166.58
+G2-ORD-1386,2026-04-09,Jackets,San Jose,Amy Gomez,Home Office,Express,122.99,0.1,1,110.69
+G2-ORD-1387,2026-04-09,Caps,Columbus,Dorothy Torres,Corporate,Standard,17.99,0.0,1,17.99
+G2-ORD-1388,2026-04-10,Sneakers,Dallas,Rebecca Gomez,Consumer,Standard,93.99,0.25,3,211.48
+G2-ORD-1389,2026-04-10,Sneakers,Austin,Helen King,Corporate,Standard,99.99,0.1,3,269.97
+G2-ORD-1390,2026-04-11,T-Shirts,Columbus,Ronald Allen,Consumer,Standard,22.99,0.25,2,34.49
+G2-ORD-1391,2026-04-11,Jeans,Columbus,Katherine Reyes,Corporate,Express,72.99,0.15,2,124.08
+G2-ORD-1392,2026-04-11,Caps,Dallas,Dorothy Adams,Consumer,Express,18.99,0.05,2,36.08
+G2-ORD-1393,2026-04-11,Jackets,Dallas,Sharon Carter,Consumer,Standard,118.99,0.05,1,113.04
+G2-ORD-1394,2026-04-11,T-Shirts, Jacksonville,Timothy Cruz,Home Office,Standard,27.99,0.2,2,44.78
+G2-ORD-1395,2026-04-12,Jackets,San Francisco,Jonathan Baker,Corporate,Standard,124.99,0.1,1,112.49
+G2-ORD-1112,2026-02-06,T-Shirts,Columbus,Edward Baker,Corporate,Standard,25.99,0.0,2,51.98
+G2-ORD-1397,2026-04-12,Caps,San Francisco,Jonathan Baker,Corporate,Standard,22.99,0.05,1,21.84
+G2-ORD-1398,2026-04-12,Caps,San Francisco,Angela Flores,Home Office,Express,19.99,0.2,3,47.98
+G2-ORD-1399,2026-04-12,Caps,San Jose,George Young,Consumer,Standard,17.99,0.1,3,48.57
+G2-ORD-1400,2026-04-13,Hoodies,Charlotte,Dorothy Scott,Consumer,Standard,56.99,0.05,1,54.14
+G2-ORD-1401,2026-04-13,Jackets,Dallas,Larry Wright,Home Office,Standard,123.99,0.1,3,334.77
+G2-ORD-1402,2026-04-13,Jeans,Austin,Joshua Nguyen,Consumer,Express,70.99,0.0,2,141.98
+G2-ORD-1403,2026-04-13,Sneakers,Dallas,Rebecca Mitchell,Consumer,Express,96.99,0.2,3,232.78
+G2-ORD-1404,2026-04-13,T-Shirts,Charlotte,Kathleen King,Home Office,Same Day,22.99,0.0,1,22.99
+G2-ORD-1405,2026-04-14,Sneakers,San Jose,Amy Gomez,Home Office,Express,97.99,0.15,3,249.87
+G2-ORD-1406,2026-04-14,Caps,Jacksonville,Anna Hill,Home Office,Standard,17.99,0.25,2,26.99
+G2-ORD-1407,2026-04-14,Sneakers,San Jose,Christopher Nguyen,Consumer,Express,95.99,0.0,1,95.99
+G2-ORD-1408,2026-04-14,Caps,Austin,Dorothy Reyes,Corporate,Standard,17.99,0.1,2,32.38
+G2-ORD-1409,2026-04-15,Sneakers,Charlotte,Kathleen King,Home Office,Express,97.99,0.2,3,235.18
+G2-ORD-1410,2026-04-15,Jeans,Jacksonville,Helen Evans,Corporate,Same Day,67.99,0.2,2,108.78
+G2-ORD-1411,2026-04-15,T-Shirts,Austin,Pamela Edwards,Consumer,Standard,26.99,0.15,2,45.88
+G2-ORD-1412,2026-04-15,Caps,Charlotte,Samantha Gomez,Corporate,Standard,20.99,0.25,3,47.23
+G2-ORD-1413,2026-04-15,T-Shirts,Jacksonville,Amy Hill,Corporate,Standard,22.99,0.25,2,34.49
+G2-ORD-1414,2026-04-15,Caps,Columbus,Nicholas Hill,Consumer,Express,19.99,0.05,1,18.99
+G2-ORD-1415,2026-04-16,Sneakers,Charlotte,Kathleen King,Home Office,Standard,99.99,0.2,2,159.98
+G2-ORD-1416,2026-04-17,Jeans,Jacksonville,Amy Hill,Corporate,Standard,69.99,0.05,1,66.49
+G2-ORD-1417,2026-04-17,Sneakers,Austin,Larry Green,Consumer,Express,98.99,0.15,1,84.14
+G2-ORD-1418,2026-04-17,Jeans,San Francisco,Brian Cruz,Home Office,Express,68.99,0.1,2,124.18
+G2-ORD-1419,2026-04-18,Jackets,Fort Worth,Ryan Torres,Home Office,Standard,120.99,0.0,1,120.99
+G2-ORD-1420,2026-04-18,Jackets,Columbus,Jonathan Allen,Consumer,Same Day,122.99,0.15,2,209.08
+G2-ORD-1421,2026-04-18,Jackets,Austin,Laura Flores,Consumer,Standard,119.99,0.05,1,113.99
+G2-ORD-1422,2026-04-18,T-Shirts,Dallas,Emma Mitchell,Corporate,Standard,28.99,0.05,2,55.08
+G2-ORD-1423,2026-04-18,Jackets,Jacksonville,Amy Hill,Corporate,Standard,120.99,0.25,3,272.23
+G2-ORD-1424,2026-04-18,Caps,San Jose,Benjamin Nguyen,Consumer,Standard,20.99,0.15,2,35.68
+G2-ORD-1425,2026-04-18,Jeans,Austin, Pamela Edwards,Consumer,Same Day,70.99,0.1,2,127.78
+G2-ORD-1426,2026-04-19,Sneakers,Jacksonville,jacob allen,Consumer,Standard,99.99,0.05,1,94.99
+G2-ORD-1427,2026-04-19,T-Shirts,Dallas,Brandon Nguyen,Consumer,Standard,23.99,0.0,1,23.99
+G2-ORD-1428,2026-04-19,Jeans,Austin,Pamela Edwards,Consumer,Standard,73.99,0.0,1,73.99
+G2-ORD-1429,2026-04-19,Sneakers,Austin,Brenda Carter,Consumer,Standard,95.99,0.2,2,153.58
+G2-ORD-1430,2026-04-20,Jeans,Dallas,George Scott,Corporate,Standard,72.99,0.1,3,197.07
+G2-ORD-1431,2026-04-20,T-Shirts,San Jose,Benjamin Hall,Consumer,Standard,26.99,0.15,1,22.94
+G2-ORD-1432,2026-04-20,T-Shirts,Austin,Dorothy Mitchell,Consumer,Standard,24.99,0.15,2,42.48
+G2-ORD-1433,2026-04-21,Caps,Columbus,Sharon King,Consumer,Express,17.99,0.05,1,17.09
+G2-ORD-1434,2026-04-21,Sneakers,Charlotte,Laura Hall,Consumer,Standard,95.99,0.1,1,86.39
+G2-ORD-1435,2026-04-21,Jackets,Charlotte,Gary Edwards,Consumer,Standard,117.99,0.15,1,100.29
+G2-ORD-1436,2026-04-22,Sneakers,Fort Worth,Pamela Baker,Consumer,Express,93.99,0.15,1,79.89
+G2-ORD-1437,2026-04-22, Hoodies ,Fort Worth,Joshua King,Home Office,Same Day,53.99,0.0,2,107.98
+G2-ORD-1438,2026-04-22,Jeans,Austin,Laura Flores,Consumer,Standard,74.99,0.2,2,119.98
+G2-ORD-1439,2026-04-22,T-Shirts,Jacksonville,Pamela Scott,Corporate,Express,24.99,0.15,2,42.48
+G2-ORD-1301,2026-03-18,T-Shirts,San Francisco,Anna Allen,Corporate,Standard,28.99,0.1,2,52.18
+G2-ORD-1441,2026-04-23,Sneakers,Dallas,Sharon Carter,Consumer,Express,93.99,0.15,3,239.67
+G2-ORD-1442,2026-04-23,Jackets,Charlotte,Stephen Turner,Corporate,Standard,117.99,0.2,3,283.18
+G2-ORD-1443,2026-04-23,Hoodies,Charlotte,Jacob Reyes,Consumer,Express,56.99,0.15,2,96.88
+G2-ORD-1444,2026-04-23,Caps,San Francisco,Anna Allen,Corporate,Standard,22.99,0.1,2,41.38
+G2-ORD-1445,2026-04-24,T-Shirts,Fort Worth,Brian Collins,Consumer,Standard,25.99,0.15,2,44.18
+G2-ORD-1446,2026-04-24,Caps,Charlotte,Kathleen Evans,Corporate,Standard,24.99,0.15,1,21.24
+G2-ORD-1447,2026-04-24,Jackets,Austin,Joshua Nguyen,Consumer,Same Day,120.99,0.15,2,205.68
+G2-ORD-1448,2026-04-25,Jackets,Dallas,Edward Hall,Corporate,Standard,123.99,0.15,3,316.17
+G2-ORD-1449,2026-04-25,Hoodies,Dallas,Timothy Campbell,Consumer,Standard,56.99,0.1,3,153.87
+G2-ORD-1450,2026-04-25,Caps,Columbus,Jonathan Allen,Consumer,Standard,21.99,0.1,2,39.58
+G2-ORD-1451,2026-04-25,Jackets,Columbus,Cynthia Baker,Consumer,Express,124.99,0.1,1,112.49
+G2-ORD-1452,2026-04-25,Hoodies,Jacksonville,Amy Hill,Corporate,Standard,57.99,0.0,1,57.99
+G2-ORD-1453,2026-04-25,Jeans,Dallas,Timothy Edwards,Consumer,Express,74.99,0.15,2,127.48
+G2-ORD-1454,2026-04-25,T-Shirts,Columbus,Eric Mitchell,Consumer,Express,23.99,0.05,1,22.79
+G2-ORD-1455,2026-04-25,Jackets,Jacksonville,Stephanie Reyes,Home Office,Standard,121.99,0.15,2,207.38
+G2-ORD-1456,2026-04-26,Sneakers,Charlotte,Kathleen King,Home Office,Standard,92.99,0.25,3,209.23
+G2-ORD-1457,2026-04-26,Jackets,Dallas,Angela Roberts,Consumer,Same Day,123.99,0.15,3,316.17
+G2-ORD-1458,04/26/2026,Caps,Fort Worth,Amanda Carter,Home Office,Standard,22.99,0.0,2,45.98
+G2-ORD-1459,2026-04-26,Hoodies,Fort Worth,Scott Roberts,Corporate,Same Day,54.99,0.0,1,54.99
+G2-ORD-1460,2026-04-26,Jeans,Columbus,Shirley Edwards,Consumer,Express,70.99,0.25,2,106.49
+G2-ORD-1461,2026-04-27,Sneakers,San Jose,Jacob Gomez,Corporate,Standard,95.99,0.1,1,86.39
+G2-ORD-1462,2026-04-27,Caps,Jacksonville,Jeffrey Torres,Consumer,Standard,24.99,0.15,2,42.48
+G2-ORD-1463,2026-04-27,Jeans,Dallas,Larry Evans,Consumer,Same Day,74.99,0.15,2,127.48
+G2-ORD-1464,2026-04-28,T-Shirts,Columbus,Ronald Allen,Consumer,Express,22.99,0.25,2,34.49
+G2-ORD-1465,2026-04-28,Jeans,Austin,Stephanie Parker,Home Office,Standard,70.99,0.1,2,127.78
+G2-ORD-1466,2026-04-28,T-Shirts,San Jose,Jacob Gomez,Corporate,Standard,28.99,0.05,1,27.54
+G2-ORD-1467,2026-04-28,T-Shirts,Columbus,Brenda Adams,Consumer,Standard,23.99,0.25,2,35.99
+G2-ORD-1468,2026-05-01,Jackets,San Jose,Ronald Wright,Consumer,Standard,120.99,0.1,2,217.78
+G2-ORD-1469,2026-05-01,Caps,Fort Worth,Joshua King,Home Office,Standard,21.99,0.05,1,20.89
+G2-ORD-1470,2026-05-01,Hoodies,Columbus,Edward Baker,Corporate,Standard,53.99,0.0,1,53.99
+G2-ORD-1471,2026-05-01,T-Shirts,San Jose,Cynthia Mitchell,Home Office,Same Day,24.99,0.0,1,24.99
+G2-ORD-1472,2026-05-02,Sneakers,Dallas,Scott Rivera,Corporate,Same Day,96.99,0.0,1,96.99
+G2-ORD-1473,2026-05-02,T-Shirts,San Jose,Benjamin Hill,Consumer,Same Day,28.99,0.15,2,49.28
+G2-ORD-1474,2026-05-02,Sneakers,Columbus,Ronald Allen,Consumer,Standard,99.99,0.25,3,224.98
+G2-ORD-1475,2026-05-02,Caps,Dallas,Jonathan Carter,Corporate,Express,19.99,0.05,2,37.98
+G2-ORD-1476,2026-05-02,T-Shirts,Dallas,Helen Hall,Consumer,Standard,26.99,0.1,3,72.87
+G2-ORD-1477,2026-05-03,Jeans,Charlotte,Kathleen Evans,Corporate,Standard,67.99,0.25,2,101.99
+G2-ORD-1478,2026-05-03, Jackets,San Francisco,Edward Nguyen,Corporate,Standard,120.99,0.0,1,120.99
+G2-ORD-1479,2026-05-03,Hoodies,Charlotte,Scott Campbell,Consumer,Standard,55.99,0.05,2,106.38
+G2-ORD-1480,2026-05-03,Sneakers,San Jose,Amanda Edwards,Corporate,Standard,93.99,0.15,1,79.89
+G2-ORD-1481,2026-05-03,Jackets, Austin ,George Turner,Corporate,Express,122.99,0.05,2,233.68
+G2-ORD-1482,2026-05-03,Caps,Columbus,Eric Mitchell,Consumer,Same Day,24.99,0.25,3,56.23
+G2-ORD-1483,2026-05-03,Caps,Austin,Brandon Parker,Consumer,Standard,$21.99,0.1,2,39.58
+G2-ORD-1484,2026-05-04,Jackets,San Francisco,Stephanie Rivera,Corporate,Standard,123.99,0.05,1,117.79
+G2-ORD-1485,2026-05-04,T-Shirts,Austin,Timothy Nguyen,Corporate,Standard,28.99,0.25,2,43.49
+G2-ORD-1486,2026-05-05,Sneakers,Charlotte,Christopher Hall,Corporate,Standard,98.99,0.15,3,252.42
+G2-ORD-1487,2026-05-05,Jackets,Dallas,Dorothy Hill,Consumer,Express,117.99,0.2,2,188.78
+G2-ORD-1488,2026-05-05,Hoodies,Charlotte,Kathleen Flores,Consumer,Standard,59.99,0.05,2,113.98
+G2-ORD-1489,2026-05-05,Jackets,Dallas,Christopher Gomez,Home Office,Standard,122.99,0.25,3,276.73
+G2-ORD-1490,2026-05-05,Jackets,Dallas,Sharon Carter,Consumer,Express,124.99,0.25,2,187.49
+G2-ORD-1491,2026-05-05,Caps,Dallas,Scott Diaz,Home Office,Standard,17.99,0.05,2,34.18
+G2-ORD-1492,2026-05-06,Jeans,Charlotte,Jacob Reyes,Consumer,Express,71.99,0.0,1,71.99
+G2-ORD-1493,2026-05-06,Hoodies,Charlotte,Stephen Turner,Corporate,Standard,59.99,0.1,2,107.98
+G2-ORD-1494,2026-05-06,T-Shirts,Charlotte,Brian Flores,Consumer,Standard,25.99,0.0,1,25.99
+G2-ORD-1495,2026-05-06,Hoodies,Fort Worth,Ryan Torres,Home Office,Standard,54.99,0.25,2,82.49
+G2-ORD-1496,2026-05-06,Jeans,San Jose,Cynthia Mitchell,Home Office,Standard,68.99,0.25,2,103.49
+G2-ORD-1497,2026-05-06,Caps,Austin, Laura Flores,Consumer,Express,22.99,0.2,3,55.18
+G2-ORD-1498,2026-05-06,Jackets,San Jose,Ryan Wright,Consumer,Standard,124.99,0.2,3,299.98
+G2-ORD-1499,2026-05-07,Caps,Jacksonville,Nicholas Rivera,Consumer,Standard,,0.0,2,37.98
+G2-ORD-1500,2026-05-07,Sneakers,Dallas,Dorothy Adams,Consumer,Standard,94.99,0.1,2,170.98
+G2-ORD-1501,2026-05-07,Hoodies,Charlotte,Anna Carter,Consumer,Standard,52.99,0.25,3,119.23
+G2-ORD-1502,05/07/2026,Hoodies,Charlotte,Nicole Baker,Consumer,Express,59.99,0.2,2,95.98
+G2-ORD-1503,2026-05-07,Jeans,Fort Worth,Amanda Carter,Home Office,Standard,67.99,0.0,2,135.98
+G2-ORD-1504,2026-05-08,Caps,Charlotte,Gary Wright,Consumer,Express,19.99,0.25,2,29.99
+G2-ORD-1505,2026-05-08,Jackets,Charlotte,Brian Flores,Consumer,Standard,120.99,0.05,1,114.94
+G2-ORD-1506,2026-05-09,Hoodies,Dallas,George Allen,Consumer,Express,57.99,0.1,1,52.19
+G2-ORD-1507,2026-05-09,Jeans,San Jose,Deborah Collins,Consumer,Standard,73.99,0.05,2,140.58
+G2-ORD-1508,2026-05-09,Caps,San Jose,Jacob Gomez,Corporate,Standard,23.99,0.2,2,38.38
+G2-ORD-1509,2026-05-09,Jeans,Columbus,Nicole Edwards,Corporate,Standard,72.99,0.05,1,69.34
+G2-ORD-1510,2026-05-10,Jeans,Dallas,Sharon Carter,Consumer,Same Day,74.99,0.2,2,119.98
+G2-ORD-1511,2026-05-10,Caps,Charlotte,Kathleen Evans,Corporate,Express,19.99,0.0,1,19.99
+G2-ORD-1512,2026-05-11,Sneakers,Jacksonville,Katherine Edwards,Consumer,Same Day,94.99,0.0,2,189.98
+G2-ORD-1513,2026-05-11,Jeans,San Jose,Amanda Parker,Consumer,Express,73.99,0.05,1,70.29
+G2-ORD-1514,2026-05-11,Jackets,San Jose,Deborah Collins,Consumer,Standard,124.99,0.2,2,199.98
+G2-ORD-1515,2026-05-11,Jeans,Columbus,Laura Cruz,Corporate,Express,68.99,0.0,1,68.99
+G2-ORD-1516,2026-05-11,Caps,Charlotte,Jeffrey Diaz,Consumer,Standard,23.99,0.05,2,45.58
+G2-ORD-1517,2026-05-12,Hoodies,Dallas,Emma Scott,Consumer,Same Day,54.99,0.2,2,87.98
+G2-ORD-1518,2026-05-12,Jeans,Dallas,Anna Collins,Consumer,Standard,69.99,0.15,2,118.98
+G2-ORD-1519,2026-05-12,Jeans,San Jose,Angela Torres,Consumer,Standard,67.99,0.2,3,163.18
+G2-ORD-1520,2026-05-13,Jeans,Jacksonville,Amy Hill,Corporate,Standard,68.99,0.25,2,103.49
+G2-ORD-1521,2026-05-13,Caps,San Jose,Stephen Diaz,Corporate,Express,21.99,0.05,1,20.89
+G2-ORD-1522,2026-05-13,Jackets,Dallas,George Flores,Consumer,Express,124.99,0.25,3,281.23
+G2-ORD-1523,2026-05-13,Sneakers,Dallas,Edward Hall,Corporate,Standard,96.99,0.05,1,92.14
+G2-ORD-1524,2026-05-13,Jackets,Fort Worth,Christopher Flores,Corporate,Express,118.99,0.1,2,214.18
+G2-ORD-1525,05/13/2026,Jeans,Jacksonville,Timothy Cruz,Home Office,Express,74.99,0.2,3,179.98
+G2-ORD-1526,2026-05-13,Hoodies,Dallas,Kathleen Torres,Consumer,Standard,54.99,0.0,1,54.99
+G2-ORD-1527,2026-05-14,Hoodies,Fort Worth,Ryan Torres,Home Office,Standard,56.99,0.0,1,56.99
+G2-ORD-1528,2026-05-14,T-Shirts,Charlotte,Brian Flores,Consumer,Standard,23.99,0.0,1,23.99
+G2-ORD-1529,2026-05-14,Jackets,Dallas,Rebecca Gomez,Consumer,Standard,120.99,0.25,3,272.23
+G2-ORD-1530,2026-05-14,Sneakers,Columbus,Rebecca Nguyen,Consumer,Express,94.99,0.25,2,142.49
+G2-ORD-1531,2026-05-14,Hoodies,Charlotte,Anna Carter,Consumer,Same Day,53.99,0.1,2,97.18
+G2-ORD-1532,2026-05-14,Hoodies,San Francisco,Stephanie Rivera,Corporate,Express,59.99,0.1,2,107.98
+G2-ORD-1533,2026-05-15,Jeans,Dallas,Deborah Parker,Corporate,Standard,70.99,0.0,1,70.99
+G2-ORD-1534,2026-05-15,Caps,Jacksonville,Edward Edwards,Consumer,Standard,17.99,0.0,1,17.99
+G2-ORD-1535,2026-05-15,T-Shirts,San Jose,Nicole Phillips,Consumer,Express,24.99,0.2,3,59.98
+G2-ORD-1536,2026-05-15,Hoodies,Austin,Pamela Edwards,Consumer,Same Day,53.99,0.15,3,137.67
+G2-ORD-1537,2026-05-15,Caps,San Francisco,Stephanie Rivera,Corporate,Standard,23.99,0.0,1,23.99
+G2-ORD-1326,03/24/2026,Jeans,Dallas,Stephen Young,Consumer,Standard,72.99,0.25,2,109.49
+G2-ORD-1539,2026-05-16,T-Shirts,Dallas,Jonathan Carter,Corporate,Same Day,26.99,0.2,3,64.78
+G2-ORD-1540,2026-05-16,Hoodies,Dallas,Gary Evans,Consumer,Standard,55.99,0.0,1,55.99
+G2-ORD-1541,2026-05-16,Jackets,San Francisco,Brian Cruz,Home Office,Express,119.99,0.15,2,203.98
+G2-ORD-1542,2026-05-17,T-Shirts,San Jose,Ryan Wright,Consumer,Standard,22.99,0.15,2,39.08
+G2-ORD-1543,2026-05-17,T-Shirts,San Jose,Nicole Rivera,Consumer,Same Day,26.99,0.25,3,60.73
+G2-ORD-1544,2026-05-17,T-Shirts,Columbus,Cynthia Baker,Consumer,Standard,28.99,0.2,3,69.58
+G2-ORD-1545,2026-05-17,Jeans,Dallas,Edward Wright,Home Office,Standard,73.99,0.2,2,118.38
+G2-ORD-1546,2026-05-18,Hoodies,Columbus,Nicole Edwards,Corporate,Standard,55.99,0.05,1,53.19
+G2-ORD-1547,2026-05-18,Sneakers,San Jose,Amanda Edwards,Corporate,Standard,93.99,0.25,2,140.99
+G2-ORD-1548,2026-05-18,Caps,Austin,Pamela Edwards,Consumer,Standard,17.99,0.05,2,34.18
+G2-ORD-1549,2026-05-18,Jackets,Charlotte,Stephen Turner,Corporate,Express,118.99,0.0,2,237.98
+G2-ORD-1550,2026-05-18,Jackets,Dallas,Scott Diaz,Home Office,Standard,121.99,0.1,1,109.79
+G2-ORD-1551,2026-05-19,Jeans,San Jose,Ryan Wright,Consumer,Express,71.99,0.1,2,129.58
+G2-ORD-1552,2026-05-19,Sneakers,San Jose,Cynthia Allen,Corporate,Standard,97.99,0.1,2,176.38
+G2-ORD-1553,2026-05-19,Caps,San Jose,Amanda Parker,Consumer,Standard,24.99,0.2,2,39.98
+G2-ORD-1554,2026-05-19,Sneakers,Austin,Angela King,Consumer,Standard,95.99,0.15,2,163.18
+G2-ORD-1555,2026-05-19,Jeans,Dallas,Edward Wright,Home Office,Standard,71.99,0.25,3,161.98
+G2-ORD-1556,2026-05-19,Hoodies,Charlotte,Jeffrey Carter,Consumer,Standard,56.99,0.1,1,51.29
+G2-ORD-1557,2026-05-19,Sneakers,Charlotte,Benjamin Gomez,Consumer,Standard,98.99,0.15,2,168.28
+G2-ORD-1558,2026-05-19,Sneakers,Dallas,Scott Rivera,Corporate,Standard,97.99,0.0,1,97.99
+G2-ORD-1559,2026-05-20,Sneakers,Fort Worth,Pamela Baker,Consumer,Standard,98.99,0.25,2,148.49
+G2-ORD-1560,2026-05-20,Jackets,San Jose,Amy Gomez,Home Office,Standard,119.99,0.25,3,269.98
+G2-ORD-1561,2026-05-20,Hoodies,Columbus,Sharon King,Consumer,Standard,55.99,0.15,2,95.18
+G2-ORD-1562,2026-05-20,Sneakers,Columbus,Cynthia Baker,Consumer,Standard,92.99,0.0,2,185.98
+G2-ORD-1563,2026-05-22,Hoodies,San Jose,Scott Baker,Consumer,Express,59.99,0.25,3,134.98
+G2-ORD-1564,2026-05-22,T-Shirts,Columbus,Cynthia Baker,Consumer,Same Day,29.99,0.1,2,53.98
+G2-ORD-1565,2026-05-23,T-Shirts,Dallas,Larry Wright,Home Office,Standard,25.99,0.25,2,38.99
+G2-ORD-1566,2026-05-23,Hoodies,Columbus,Cynthia Baker,Consumer,Standard,53.99,0.2,3,129.58
+G2-ORD-1567,2026-05-23,T-Shirts,Jacksonville,Justin Cruz,Consumer,Standard,29.99,0.15,3,76.47
+G2-ORD-1568,2026-05-24,Sneakers,Dallas,Jonathan Carter,Corporate,Express,93.99,0.05,2,178.58
+G2-ORD-1569,2026-05-24,Jackets,Fort Worth,Angela Nguyen,Home Office,Standard,124.99,0%,1,124.99
+G2-ORD-1570,2026-05-24,T-Shirts,Dallas,Scott Diaz,Home Office,Standard,23.99,0.05,1,22.79
+G2-ORD-1571,2026-05-24,Jeans,San Jose,Cynthia Allen,Corporate,Standard,73.99,,2,147.98
+G2-ORD-1572,2026-05-25,Hoodies,Dallas,Cynthia Green,Corporate,Same Day,54.99,5%,1,52.24
+G2-ORD-1573,2026-05-25,jackets,Fort Worth,Edward Gomez,Corporate,Same Day,121.99,0.25,2,182.99
+G2-ORD-1574,2026-05-25,Hoodies,Austin,Brian Baker,Home Office,Standard,58.99,0.0,1,58.99
+G2-ORD-1575,2026-05-25,Hoodies,Austin,Dorothy Reyes,Corporate,Standard,53.99,0.25,3,121.48
+G2-ORD-1576,2026-05-25,Jeans,Charlotte,Stephen Turner,Corporate,Express,67.99,0.15,2,115.58
+G2-ORD-1577,2026-05-25,Jackets,Dallas,George Flores,Consumer,Standard,121.99,0.0,1,121.99
+G2-ORD-1578,2026-05-26,Jeans,Dallas,Amy Cruz,Corporate,Same Day,72.99,0.05,2,138.68
+G2-ORD-1579,2026-05-26,Jackets,Columbus,Edward Baker,Corporate,Standard,122.99,0.1,2,221.38
+G2-ORD-1580,2026-05-26,Caps,,Nicole Edwards,Corporate,Express,17.99,,3,45.87
+G2-ORD-1581,2026-05-27,Caps,Dallas,Timothy Nelson,Consumer,Standard,18.99,0.1,3,51.27
+G2-ORD-1582,2026-05-27, Caps ,Columbus,Anna Campbell,Consumer,Standard,18.99,0.05,2,36.08
+G2-ORD-1583,2026-05-27,Sneakers,Columbus,Shirley Edwards,Consumer,Express,94.99,0.2,2,151.98
+G2-ORD-1584,2026-05-27,Caps,Columbus,Shirley Young,Consumer,Same Day,21.99,0.25,2,32.99
+G2-ORD-1585,2026-05-27,Jackets,San Jose,George Young,Consumer,Standard,118.99,0.1,1,107.09
+G2-ORD-1586,2026-05-28,Caps,Dallas,Amy Phillips,Home Office,Standard,24.99,0.2,3,59.98
+G2-ORD-1587,2026-05-28,Hoodies,San Francisco,Anna Allen,,Standard,59.99,0.25,2,89.99
+G2-ORD-1588,2026-05-28,Jackets,San Francisco,Benjamin Roberts,Consumer,Standard,119.99,0.2,3,287.98
+G2-ORD-1589,2026-05-28,Jackets,Jacksonville,Pamela Scott,Corporate,Standard,120.99,0.25,2,181.49
+G2-ORD-1590,2026-05-28,Jeans,San Francisco,Laura Wright,Consumer,Express,71.99,0.25,3,161.98
+G2-ORD-1591,2026-05-28,T-Shirts,Dallas,Brandon Green,Consumer,Standard,26.99,0.15,1,22.94
+G2-ORD-1592,2026-06-01,Sneakers,San Jose,Benjamin Phillips,Consumer,Standard,93.99,0.25,3,211.48
+G2-ORD-1593,2026-06-01,Jackets,San Jose,George Young,Consumer,Standard,121.99,0.25,2,182.99
+G2-ORD-1594,2026-06-02,T-Shirts,Dallas,Amanda Wright,Consumer,Standard,23.99,0.05,1,22.79
+G2-ORD-1595,2026-06-02,Jackets,Columbus,Laura Cruz,Corporate,Express,118.99,0.2,3,285.58
+G2-ORD-1596,2026-06-02,T-Shirts,Dallas,Gary Evans,Consumer,Express,28.99,0.25,2,43.49
+G2-ORD-1597,2026-06-02,Jeans,San Jose,Jacob Gomez,Corporate,Express,74.99,0.25,2,112.49
+G2-ORD-1598,2026-06-02,Jeans,Charlotte,Samantha Turner,Corporate,Standard,71.99,0.25,3,161.98
+G2-ORD-1599,2026-06-03,T-Shirts,Austin,Joshua Nguyen,Consumer,Standard,29.99,0.25,2,44.99
+G2-ORD-1600,2026-06-03,Hoodies,Austin,Joshua Scott,Consumer,Standard,54.99,0.25,3,123.73
+G2-ORD-1601,2026-06-03,T-Shirts,Jacksonville, Pamela Turner ,Consumer,Express,28.99,0.0,1,28.99
+G2-ORD-1602,2026-06-04,T-Shirts,Columbus,Eric Mitchell,Consumer,Standard,28.99,0.15,2,49.28
+G2-ORD-1603,2026-06-04,Jackets,Austin,Ryan Campbell,Corporate,Same Day,119.99,0.15,2,203.98
+G2-ORD-1604,2026-06-04,Hoodies,Dallas,Emma Mitchell,Corporate,Standard,53.99,0.05,2,102.58
+G2-ORD-1605,2026-06-04,Caps,Columbus,Jonathan Allen,Consumer,Same Day,19.99,0.1,2,35.98
+G2-ORD-1606,2026-06-05,Jeans,Dallas,Larry Evans,Consumer,Standard,70.99,0.15,1,60.34
+G2-ORD-1607,2026-06-05,Hoodies,Columbus,Sharon King,Consumer,Express,55.99,0.1,3,151.17
+G2-ORD-1608,2026-06-05,Sneakers,Fort Worth,Brian Collins,Consumer,Standard,94.99,0.25,2,142.49
+G2-ORD-1609,2026-06-05,Sneakers,Jacksonville,Ryan Scott,Consumer,Same Day,97.99,0.1,3,264.57
+G2-ORD-1610,2026-06-06,T-Shirts,Dallas,Brandon Nguyen,Consumer,Express,26.99,0.05,1,25.64
+G2-ORD-1611,2026-06-06,T-Shirts,Jacksonville,Amy Hill,Corporate,Same Day,29.99,0.25,3,67.48
+G2-ORD-1612,2026-06-06,Caps,Austin,Dorothy Reyes,Corporate,Standard,21.99,0.1,2,39.58
+G2-ORD-1613,2026-06-06,Caps,Fort Worth,Jeffrey Rivera,Consumer,Express,17.99,0.15,2,30.58
+G2-ORD-1614,2026-06-06,T-Shirts,San Francisco,Angela Flores,Home Office,Standard,22.99,0.25,2,34.49
+G2-ORD-1615,2026-06-06,Jackets,Dallas,Brandon Mitchell,Corporate,Standard,121.99,0.05,1,115.89
+G2-ORD-1616,2026-06-07,Jackets,Dallas,Brian Reyes,Corporate,Standard,117.99,0.25,3,265.48
+G2-ORD-1561,2026-05-20,Hoodies,Columbus,Sharon King,Consumer,Standard,55.99,0.15,2,95.18
+G2-ORD-1618,2026-06-07,Sneakers,Jacksonville,Ronald Nelson,,Standard,99.99,0.2,3,239.98
+G2-ORD-1619,2026-06-07,Caps,Jacksonville,Nicholas Rivera,Consumer,Standard,23.99,0.15,2,40.78
+G2-ORD-1620,2026-06-07,Jeans,San Jose,Jacob Gomez,Corporate,Standard,70.99,0.25,3,159.73
+G2-ORD-1621,2026-06-08,T-Shirts,Austin,Joshua Scott,Consumer,Standard,26.99,0.15,2,45.88
+G2-ORD-1622,2026-06-08,Caps,Columbus,Sharon King,Consumer,Standard,21.99,0.1,1,19.79
+G2-ORD-1951,2026-08-19,Jeans,Charlotte,Laura Torres,Consumer,Same Day,,0.1,2,140.38
+G2-ORD-1624,2026-06-08,Jackets,Austin,Larry Green,Consumer,Same Day,117.99,0.15,2,200.58
+G2-ORD-1625,2026-06-08,T-Shirts,Jacksonville,Jacob Allen,Consumer,Express,26.99,0.1,2,48.58
+G2-ORD-1626,2026-06-08,Caps,Austin,Amy Turner,Consumer,Standard,19.99,0.25,3,44.98
+G2-ORD-1627,2026-06-08,Caps,Austin,Joshua Scott,Consumer,Standard,17.99,0.1,3,48.57
+G2-ORD-1628,2026-06-08,Jackets,Austin,Larry Green,Consumer,Express,121.99,0.05,2,231.78
+G2-ORD-1629,2026-06-08,Sneakers,Dallas,Pamela Evans,Consumer,Same Day,97.99,25%,3,220.48
+G2-ORD-1630,2026-06-09,Jeans,Jacksonville,Timothy Cruz,Home Office,Standard,67.99,0.15,2,115.58
+G2-ORD-1178,2026-02-21,T-Shirts,Fort Worth,Ryan Torres,Home Office,Standard,24.99,0.2,2,39.98
+G2-ORD-1632,2026-06-09,T-Shirts,Charlotte,Kathleen Flores,Consumer,Standard,24.99,0.15,2,42.48
+G2-ORD-1633,2026-06-09,T-Shirts,Columbus,Angela Wright,Consumer,Standard,24.99,0.25,3,56.23
+G2-ORD-1634,2026-06-09,Caps,Austin,Stephanie Cruz,Consumer,Express,22.99,0.05,1,21.84
+G2-ORD-1635,2026-06-09,T-Shirts,Charlotte,Dorothy Scott,Consumer,Standard,24.99,0.0,1,24.99
+G2-ORD-1636,2026-06-09,T-Shirts,Columbus,Dorothy Evans,Corporate,Express,22.99,0.2,2,36.78
+G2-ORD-1637,2026-06-10,hoodies,Columbus,Dorothy Torres,Corporate,Same Day,56.99,0.25,2,85.49
+G2-ORD-1638,2026-06-10,Caps,Austin,Stephanie Parker,Home Office,Same Day,19.99,0.25,2,29.99
+G2-ORD-1639,2026-06-10,Sneakers,San Jose,Benjamin Nguyen,Consumer,Express,94.99,0.2,2,151.98
+G2-ORD-1640,2026-06-10,Jackets,Fort Worth,Rebecca Nelson,Consumer,Express,117.99,0.25,3,265.48
+G2-ORD-1641,2026-06-11,Hoodies,Charlotte,Anna Carter,Consumer,Standard,52.99,0.1,1,47.69
+G2-ORD-1642,2026-06-11,Hoodies,Charlotte,Scott Campbell,Consumer,Standard,59.99,0.15,1,50.99
+G2-ORD-1643,2026-06-11,Hoodies,Dallas,Helen Turner,Consumer,Standard,53.99,0.0,1,53.99
+G2-ORD-1644,2026-06-11,T-Shirts,Columbus,Cynthia Baker,Consumer,Standard,26.99,0.1,2,48.58
+G2-ORD-1645,2026-06-11,Jeans,San Francisco,Stephanie Rivera,Corporate,Same Day,72.99,0.25,2,109.49
+G2-ORD-1646,2026-06-12,Sneakers,Charlotte,Kathleen Flores,Consumer,Standard,97.99,0.05,1,93.09
+G2-ORD-1647,2026-06-12,Caps,Austin,Nicholas Young,Consumer,Standard,21.99,0.2,3,52.78
+G2-ORD-1648,2026-06-12,Jeans,Austin,Nicholas Turner,Corporate,Express,70.99,0.15,3,181.02
+G2-ORD-1649,2026-06-12,T-Shirts,Jacksonville,Jacob Allen,Consumer,Standard,22.99,0.0,2,45.98
+G2-ORD-1650,2026-06-12,Hoodies,Jacksonville,Jacob Allen,Consumer,Express,58.99,0.2,2,94.38
+G2-ORD-1651,2026-06-13,Jackets,Austin,Stephanie Parker,Home Office,Same Day,120.99,0.2,2,193.58
+G2-ORD-1652,2026-06-13,Sneakers,Columbus,Anna Campbell,Consumer,Standard,96.99,0.1,2,174.58
+G2-ORD-1653,2026-06-13,Jeans,Jacksonville,Scott King,Consumer,Express,67.99,0.1,2,122.38
+G2-ORD-1654,2026-06-13,T-Shirts,Austin,Joshua Nguyen,Consumer,Standard,23.99,0.25,2,35.99
+G2-ORD-1655,2026-06-13,Sneakers,Fort Worth,Justin Flores,Corporate,Express,93.99,0.05,2,178.58
+G2-ORD-1656,2026-06-13,Sneakers,Dallas,George Flores,Consumer,Standard,93.99,0.1,2,169.18
+G2-ORD-1657,2026-06-13,Hoodies,Austin,Stephanie Collins,Corporate,Standard,54.99,,1,46.74
+G2-ORD-1658,2026-06-14,Hoodies,Jacksonville,Stephanie Reyes,Home Office,Standard,53.99,0.0,1,53.99
+G2-ORD-1659,2026-06-14,T-Shirts,Dallas,Emma Mitchell,Corporate,Standard,27.99,0.0,1,27.99
+G2-ORD-1660,2026-06-14,T-Shirts,San Jose,Joshua Cruz,Consumer,Standard,26.99,0.2,2,43.18
+G2-ORD-1661,2026-06-14,T-Shirts,San Jose,Amy Collins,Home Office,Standard,28.99,0.2,3,69.58
+G2-ORD-1662,06/14/2026,Hoodies,San Jose, Jacob Gomez ,Corporate,Same Day,59.99,0.1,1,53.99
+G2-ORD-1663,2026-06-14,T-Shirts,Fort Worth,Edward Gomez,Corporate,Express,24.99,0.25,2,37.49
+G2-ORD-1664,2026-06-15,Hoodies,Dallas,Katherine Carter,Consumer,Same Day,52.99,0.15,2,90.08
+G2-ORD-1665,2026-06-16,Jackets,Fort Worth,Brian Collins,Consumer,Express,118.99,0.0,1,118.99
+G2-ORD-1666,2026-06-16,Jeans, Dallas,Pamela Evans,Consumer,Same Day,68.99,25%,3,155.23
+G2-ORD-1667,2026-06-16,T-Shirts,San Jose,Stephen Green,Corporate,Standard,23.99,0.0,1,23.99
+G2-ORD-1668,2026-06-16,T-Shirts,Charlotte,Justin Campbell,Consumer,Express,29.99,0.05,1,28.49
+G2-ORD-1669,2026-06-16,Caps,Austin,Angela King,Consumer,Standard,24.99,0.2,2,39.98
+G2-ORD-1670,2026-06-16,Jeans,Fort Worth,Timothy Wright,Home Office,Same Day,70.99,0.25,3,159.73
+G2-ORD-1671,2026-06-16,Jeans,Fort Worth,Angela Nguyen,Home Office,Standard,71.99,0.15,1,61.19
+G2-ORD-1672,2026-06-16,Jackets,Dallas,Rebecca Gomez,Consumer,Standard,119.99,0.2,2,191.98
+G2-ORD-1673,2026-06-17,Caps,Jacksonville,Brenda Reyes,Home Office,Standard,21.99,0.2,3,52.78
+G2-ORD-1674,2026-06-17,T-Shirts,Dallas,Angela Roberts,Consumer,Same Day,29.99,0.0,1,29.99
+G2-ORD-1675,2026-06-18,Hoodies,Columbus,Dorothy Evans,Corporate,Standard,54.99,0.25,3,123.73
+G2-ORD-1676,2026-06-18,Sneakers,San Francisco,Benjamin Diaz,Consumer,Standard,99.99,0.2,2,159.98
+G2-ORD-1677,2026-06-19,Jackets,San Jose,Christopher Nguyen,Consumer,Standard,121.99,0.15,3,311.07
+G2-ORD-1678,2026-06-19,Sneakers,Dallas,Timothy Campbell,Consumer,Express,92.99,0.05,1,88.34
+G2-ORD-1679,2026-06-19,Jeans,San Jose,Cynthia Allen,Corporate,Express,73.99,0.2,2,118.38
+G2-ORD-1680,2026-06-19,Sneakers,Dallas,Brandon Nguyen,Consumer,Standard,96.99,0.0,1,96.99
+G2-ORD-1681,2026-06-19,Sneakers,San Francisco,Benjamin Diaz,Consumer,Standard,93.99,0.05,1,89.29
+G2-ORD-1682,2026-06-19,Jeans,Dallas,Anna Collins,Consumer,Same Day,74.99,0.0,2,149.98
+G2-ORD-1683,2026-06-20,T-Shirts,jacksonville,Edward Mitchell,Corporate,Standard,26.99,0.1,2,48.58
+G2-ORD-1684,2026-06-20,T-Shirts,Columbus,Sharon King,Consumer,Standard,26.99,0.1,3,72.87
+G2-ORD-1685,2026-06-20,Caps,Fort Worth,Angela Nguyen,Home Office,Express,19.99,0.25,3,44.98
+G2-ORD-1686,2026-06-21,Caps,Columbus,Shirley Young,Consumer,Express,19.99,0.25,3,44.98
+G2-ORD-1687,2026-06-21,Sneakers,Fort Worth,Nicole Carter,Consumer,Standard,96.99,0.1,3,261.87
+G2-ORD-1688,2026-06-21,Jeans,Dallas,Cynthia Green,Corporate,Standard,74.99,0.2,3,179.98
+G2-ORD-1689,2026-06-21,T-Shirts,San Jose,Cynthia Mitchell,Home Office,Express,26.99,0.05,2,51.28
+G2-ORD-1690,2026-06-21,Hoodies,Charlotte,Stephen Turner,Corporate,Standard,58.99,0.15,2,100.28
+G2-ORD-1691,2026-06-22,T-Shirts,San Jose,Stephen Green,Corporate,Standard,23.99,0.05,2,45.58
+G2-ORD-1692,2026-06-22,Jeans,San Jose,Shirley Phillips,Consumer,Standard,71.99,0.0,1,71.99
+G2-ORD-1693,2026-06-22,Caps,Columbus,Gary Allen,Consumer,Express,17.99,0.15,3,45.87
+G2-ORD-1694,2026-06-22,Hoodies,San Jose,Amy Gomez,Home Office,Same Day,57.99,0.2,2,92.78
+G2-ORD-1695,2026-06-22,T-Shirts,San Jose,Ronald Wright,Consumer,Same Day,26.99,0.25,2,40.49
+G2-ORD-1696,2026-06-23,Hoodies,Jacksonville,Ryan Scott,Consumer,Standard,58.99,0.15,3,150.42
+G2-ORD-1697,2026-06-24,Caps,Charlotte,Scott Campbell,Consumer,Standard,19.99,0.0,1,19.99
+G2-ORD-1698,2026-06-24,Caps,Columbus,Katherine Reyes,Corporate,Express,22.99,0.25,3,51.73
+G2-ORD-1699,2026-06-24, Sneakers,Columbus,Dorothy Torres,Corporate,Standard,95.99,0.2,2,153.58
+G2-ORD-1700,2026-06-24,Jackets,Charlotte,Jeffrey Diaz,Consumer,Express,119.99,0.1,3,323.97
+G2-ORD-1701,2026-06-25,T-Shirts,Jacksonville,Katherine Edwards,Consumer,Standard,25.99,0.2,3,62.38
+G2-ORD-1702,2026-06-25,T-Shirts,San Jose,Benjamin Hall,Consumer,Standard,26.99,0.15,2,45.88
+G2-ORD-1703,2026-06-26,Sneakers,Dallas,Jacob Turner,Corporate,Standard,97.99,0.2,2,156.78
+G2-ORD-1704,2026-06-26,Jeans,Fort Worth,Scott Roberts,Corporate,Standard,74.99,0.2,3,179.98
+G2-ORD-1705,2026-06-26,Hoodies,Columbus,Edward Carter,Home Office,Standard,52.99,0.2,3,127.18
+G2-ORD-1465,2026-04-28,Jeans,Austin,Stephanie Parker,Home Office,Standard,70.99,0.1,2,127.78
+G2-ORD-1707,2026-06-26,Caps,San Francisco,Pamela Collins,Consumer,Same Day,22.99,0.1,3,62.07
+G2-ORD-1708,2026-06-26,Sneakers,Austin,Brenda Carter,Consumer,Standard,93.99,0.05,1,89.29
+G2-ORD-1709,2026-06-26,Hoodies,Austin,Stephanie Baker,Consumer,Standard,55.99,0.0,1,55.99
+G2-ORD-1710,2026-06-27,Sneakers,Fort Worth,Scott Roberts,Corporate,Standard,93.99,0.15,2,159.78
+G2-ORD-1711,2026-06-27,Caps,Jacksonville,Ronald Nelson,Consumer,Same Day,24.99,0.05,2,47.48
+G2-ORD-1712,2026-06-27,Jeans,San Jose,Scott Carter,Consumer,Same Day,72.99,0.2,2,116.78
+G2-ORD-1713,2026-06-27,Caps,Dallas,Larry Evans,Consumer,Same Day,22.99,0.15,2,39.08
+G2-ORD-1714,2026-06-27,Jackets,San Jose,Christopher Nguyen,Consumer,Standard,121.99,0.15,3,311.07
+G2-ORD-1715,2026-06-28,Sneakers,Dallas,Timothy Campbell,Consumer,Standard,98.99,0.0,1,98.99
+G2-ORD-1716,2026-06-28,Hoodies,Columbus,Sharon King,Consumer,Same Day,53.99,,2,86.38
+G2-ORD-1717,2026-06-28,T-Shirts,Austin,Eric Flores,Consumer,Standard,22.99,0.1,3,62.07
+G2-ORD-1718,2026-06-28,Hoodies,San Francisco,Anna Allen,Corporate,Standard,53.99,0.1,2,97.18
+G2-ORD-1719,2026-07-01,T-Shirts,San Jose,Sharon Roberts,Corporate,Standard,25.99,,2,46.78
+G2-ORD-1720,2026-07-01,Caps,Dallas,Rebecca Gomez,Consumer,Same Day,17.99,,2,30.58
+G2-ORD-1721,2026-07-01,T-Shirts,Austin,Jeffrey Young,Corporate,Express,27.99,0.15,3,71.37
+G2-ORD-1722,2026-07-01,Jeans,,Nicole Phillips,Consumer,Standard,73.99,0.1,3,199.77
+G2-ORD-1723,2026-07-01,Jeans,Dallas,Jonathan Carter,Corporate,Express,72.99,0.15,2,124.08
+G2-ORD-1724,2026-07-01,Jackets,San Francisco,Laura Allen,Home Office,Standard,122.99,0.15,3,313.62
+G2-ORD-1725,2026-07-01,T-Shirts,Dallas, Ronald Diaz ,Consumer,Standard,25.99,0.1,2,46.78
+G2-ORD-1726,2026-07-01,T-Shirts,Charlotte,Gary Edwards,Consumer,Standard,26.99,0.2,2,43.18
+G2-ORD-1727,2026-07-01,T-Shirts,Dallas,Amanda Wright,Consumer,Standard,23.99,0.25,3,53.98
+G2-ORD-1728,2026-07-02,Jackets,Dallas,Brandon Nguyen,Consumer,Same Day,118.99,0.2,2,190.38
+G2-ORD-1729,2026-07-02,T-Shirts,Jacksonville,Justin Cruz,Consumer,Standard,24.99,0.15,1,21.24
+G2-ORD-1730,2026-07-03,T-Shirts,Austin,Christopher Collins,Consumer,Same Day,26.99,0.1,2,48.58
+G2-ORD-1731,2026-07-03,Jackets,Austin,Eric Flores,Consumer,Standard,118.99,0.2,3,285.58
+G2-ORD-1732,2026-07-03,T-Shirts,San Francisco,Angela Flores,Home Office,Same Day,24.99,0.2,2,39.98
+G2-ORD-1733,2026-07-03,Sneakers,Dallas,Jeffrey Gomez,Consumer,Express,98.99,0.15,2,168.28
+G2-ORD-1734,2026-07-03,Sneakers,San Francisco,Ronald Scott,Consumer,Express,99.99,0.15,2,169.98
+G2-ORD-1735,2026-07-03,Hoodies,,Gary Evans,Consumer,Express,54.99,0.1,3,148.47
+G2-ORD-1736,2026-07-04,T-Shirts,Dallas,Amanda Wright,Consumer,Express,25.99,0.25,3,58.48
+G2-ORD-1737,2026-07-04,Jackets,Jacksonville,Pamela Scott,Corporate,Standard,120.99,0.1,1,108.89
+G2-ORD-1738,2026-07-04,Caps,Fort Worth,Timothy Wright,Home Office,Standard,21.99,0.25,2,32.99
+G2-ORD-1739,2026-07-04,T-Shirts,Dallas,Kathleen Torres,Consumer,Express,23.99,0.25,3,53.98
+G2-ORD-1740,2026-07-05,Hoodies,Dallas,Scott Diaz,Home Office,Standard,52.99,0.1,2,95.38
+G2-ORD-1741,2026-07-05,Jackets,Dallas,Rebecca Gomez,Consumer,Same Day,117.99,0.2,2,188.78
+G2-ORD-1742,2026-07-05,Jackets,Columbus,Stephanie Nelson,Consumer,Same Day,117.99,0.1,1,106.19
+G2-ORD-1743,2026-07-05,Jeans,Dallas,Timothy Campbell,Consumer,Express,71.99,0.25,3,161.98
+G2-ORD-1744,2026-07-05,T-Shirts,Austin,Joshua Scott,Consumer,Express,29.99,0.15,2,50.98
+G2-ORD-1745,2026-07-05,Jackets,Dallas,Ryan Mitchell,Consumer,Standard,121.99,0.1,3,329.37
+G2-ORD-1746,2026-07-06,T-Shirts,Dallas,Dorothy Hill,Consumer,Standard,28.99,0.15,3,73.92
+G2-ORD-1747,2026-07-06,Jeans,Fort Worth,Ryan Torres,Home Office,Standard,70.99,0.15,2,120.68
+G2-ORD-1748,2026-07-06,T-Shirts,Fort Worth,Edward Gomez,Corporate,Standard,24.99,0.1,1,22.49
+G2-ORD-1749,2026-07-06,Hoodies,Dallas,Timothy Gomez,Consumer,Express,53.99,0.2,2,86.38
+G2-ORD-1750,2026-07-06,Sneakers,Columbus,Eric Mitchell,Consumer,Standard,99.99,0.25,2,149.99
+G2-ORD-1751,2026-07-06,Jeans,Fort Worth,Rebecca Nelson,Consumer,Express,67.99,0.15,3,173.37
+G2-ORD-1752,2026-07-07,Jeans,Jacksonville,Pamela Turner,Consumer,Standard,72.99,0.25,2,109.49
+G2-ORD-1753,2026-07-07,T-Shirts,Dallas,Rebecca Gomez,Consumer,Standard,25.99,0.2,3,62.38
+G2-ORD-1754,2026-07-07,T-Shirts,Jacksonville,Katherine Edwards,Consumer,Standard,26.99,0.1,3,72.87
+G2-ORD-1755,2026-07-07,T-Shirts,San Jose,Sharon Roberts,Corporate,Standard,26.99,0.2,3,64.78
+G2-ORD-1756,2026-07-08,T-Shirts,San Francisco,Ronald Scott,Consumer,Standard,29.99,0.1,3,80.97
+G2-ORD-1757,2026-07-08,Jeans,San Jose,Sharon Roberts,Corporate,Standard,73.99,0.1,3,199.77
+G2-ORD-1758,2026-07-08,Hoodies,Charlotte,Dorothy Scott,Consumer,Same Day,55.99,0.25,3,125.98
+G2-ORD-1759,2026-07-08,Sneakers,Dallas,Scott Rivera,Corporate,Standard,94.99,0.1,3,256.47
+G2-ORD-1760,2026-07-08,Sneakers,Dallas,Sharon Carter,Consumer,Same Day,98.99,0.15,2,168.28
+G2-ORD-1761,2026-07-08,Caps,Austin,Timothy Nguyen,Corporate,Standard,17.99,0.1,1,16.19
+G2-ORD-1762,2026-07-09,Hoodies,Fort Worth,Jacob Parker,Corporate,Standard,56.99,20%,2,91.18
+G2-ORD-1763,2026-07-09,Sneakers,San Jose,Sharon Roberts,Corporate,Express,99.99,0.1,2,179.98
+G2-ORD-1764,2026-07-09,Caps,San Jose,Benjamin Hill,Consumer,Standard,23.99,0.15,3,61.17
+G2-ORD-1765,2026-07-09,Caps,Austin,Stephanie Collins,Corporate,Standard,18.99,0.15,2,32.28
+G2-ORD-1766,2026-07-09,T-Shirts,Dallas,George Flores,Consumer,Express,24.99,0.2,2,39.98
+G2-ORD-1767,2026-07-09,T-Shirts,Dallas,Brandon Roberts,Consumer,Standard,26.99,0.25,2,40.49
+G2-ORD-1768,2026-07-09,Hoodies,Austin,Stephanie Parker,Home Office,Standard,57.99,0.15,1,49.29
+G2-ORD-1769,2026-07-10,Jeans,Dallas,Stephen Young,Consumer,Express,72.99,0.25,3,164.23
+G2-ORD-1770,2026-07-10,T-Shirts,San Jose,Benjamin Hill,Consumer,Express,23.99,0.2,2,38.38
+G2-ORD-1771,2026-07-10,T-Shirts,Charlotte,Shirley King,Consumer,Standard,27.99,0.15,2,47.58
+G2-ORD-1772,2026-07-10,Jackets,Dallas,Shirley Hall,Corporate,Same Day,117.99,0.2,2,188.78
+G2-ORD-1773,2026-07-10,Hoodies,Dallas,Timothy Gomez,Consumer,Standard,57.99,0.15,2,98.58
+G2-ORD-1774,2026-07-11,Hoodies,Charlotte,Christopher Hall,Corporate,Express,54.99,0.1,3,148.47
+G2-ORD-1775,2026-07-11,Jackets,Dallas,Justin Diaz,Consumer,Express,124.99,0.2,3,299.98
+G2-ORD-1776,2026-07-11,Sneakers,,Edward Allen,Corporate,Standard,97.99,0.25,3,220.48
+G2-ORD-1777,2026-07-11,Jackets,Dallas,Amy Phillips,Home Office,Standard,118.99,0.1,3,321.27
+G2-ORD-1778,2026-07-11,T-Shirts,Austin,Joshua Nguyen,Consumer,Standard,29.99,0.2,2,47.98
+G2-ORD-1779,2026-07-11,T-Shirts,Dallas,Stephen Young,Consumer,Express,29.99,0.1,2,53.98
+G2-ORD-1780,2026-07-11,Jeans,Charlotte,Timothy Turner,Corporate,Standard,67.99,0.25,3,152.98
+G2-ORD-1781,2026-07-11,Hoodies,Dallas,Rebecca Mitchell,Consumer,Same Day,54.99,0.1,2,98.98
+G2-ORD-1782,2026-07-11,Jeans,San Francisco,Benjamin Roberts,Consumer,Standard,67.99,0.25,3,152.98
+G2-ORD-1783,2026-07-12,Caps,San Jose,Ryan Wright,Consumer,Standard,23.99,0.2,2,38.38
+G2-ORD-1784,2026-07-12,Jackets,San Jose,Amy Gomez,Home Office,Standard,121.99,0.25,3,274.48
+G2-ORD-1785,2026-07-12,Caps,Austin,Stephanie Parker,Home Office,Standard,23.99,0.1,1,21.59
+G2-ORD-1786,2026-07-13,Sneakers,Dallas,Helen Hall,Consumer,Same Day,97.99,0.2,2,156.78
+G2-ORD-1787,2026-07-13,Caps,Dallas,Samantha Baker,Home Office,Standard,23.99,0.1,3,64.77
+G2-ORD-1788,2026-07-13,Hoodies,San Jose,Shirley Phillips,Consumer,Express,56.99,0.25,2,85.49
+G2-ORD-1789,2026-07-13,T-Shirts,San Jose,Ronald Gomez,Consumer,Standard,22.99,0.15,3,58.62
+G2-ORD-1790,2026-07-13,Hoodies,Austin,Joshua Nguyen,Consumer,Same Day,53.99,0.15,2,91.78
+G2-ORD-1791,2026-07-13,Jeans,San Francisco,Eric Torres,Consumer,Standard,68.99,0.25,3,155.23
+G2-ORD-1792,2026-07-14,T-Shirts,Charlotte,Brian Flores,Consumer,Express,24.99,0.15,2,42.48
+G2-ORD-1793,2026-07-14,Jeans,Dallas,george allen,Consumer,Standard,68.99,0.2,2,110.38
+G2-ORD-1794,2026-07-14,Jeans,Fort Worth,Scott Roberts,Corporate,Express,74.99,0.15,1,63.74
+G2-ORD-1795,2026-07-14,Hoodies,Dallas,Helen Hall,Consumer,Standard,55.99,0.2,2,89.58
+G2-ORD-1796,2026-07-14,Hoodies,Fort Worth,Dorothy Campbell,Home Office,Standard,59.99,20%,2,95.98
+G2-ORD-1797,2026-07-14,Hoodies, Charlotte ,Dorothy Nelson,Corporate,Standard,,0.1,2,97.18
+G2-ORD-1798,2026-07-14,T-Shirts,Fort Worth,Brandon Rivera,Consumer,Express,24.99,0.1,2,44.98
+G2-ORD-1799,2026-07-14,Hoodies,Jacksonville,Jeffrey Torres,Consumer,Express,57.99,0.15,2,98.58
+G2-ORD-1800,2026-07-15,T-Shirts,Jacksonville, Helen Evans ,Corporate,Express,26.99,0.15,2,45.88
+G2-ORD-1801,2026-07-15,Jeans,Charlotte,Gary Wright,Consumer,Express,69.99,0.25,3,157.48
+G2-ORD-1802,2026-07-15,Jackets,Jacksonville,Christopher Campbell,Corporate,Same Day,120.99,0.15,3,308.52
+G2-ORD-1803,2026-07-15,Sneakers,San Jose,Christopher Nguyen,Consumer,Same Day,94.99,0.25,3,213.73
+G2-ORD-1804,2026-07-15,Hoodies,San Jose,George Hall,Consumer,Standard,$52.99,0.2,2,84.78
+G2-ORD-1805,2026-07-16,T-Shirts,Fort Worth,Brian Hill,Consumer,Standard,29.99,0.1,1,26.99
+G2-ORD-1806,2026-07-16,T-Shirts,Dallas,Helen Hall,Consumer,Express,26.99,0.25,3,60.73
+G2-ORD-1807,2026-07-16,T-Shirts,Dallas,Pamela Evans,Consumer,Standard,25.99,0.15,1,22.09
+G2-ORD-1808,2026-07-16,Jackets,Dallas,Emma Scott,Consumer,Standard,117.99,0.1,3,318.57
+G2-ORD-1809,2026-07-16,Jeans,San Jose,Joshua Cruz,,Standard,72.99,0.25,3,164.23
+G2-ORD-1810,2026-07-16,Jackets,Dallas,Larry Wright,Home Office,Same Day,122.99,0.15,2,209.08
+G2-ORD-1811,2026-07-16,T-Shirts,Fort Worth,Nicole Carter,Consumer,Standard,25.99,0.25,2,38.99
+G2-ORD-1812,2026-07-17,Jackets,Dallas,Angela Baker,Consumer,Express,119.99,0.1,2,215.98
+G2-ORD-1813,2026-07-17,Caps,Austin,Stephanie Baker,Consumer,Standard,22.99,0.2,2,36.78
+G2-ORD-1814,2026-07-17,Hoodies,San Jose,Anna Phillips,Corporate,Express,57.99,0.1,1,52.19
+G2-ORD-1815,2026-07-17,Sneakers,Dallas,Sharon Carter,Consumer,Standard,92.99,0.15,1,79.04
+G2-ORD-1816,2026-07-17,Hoodies, Jacksonville,Samantha Parker,Consumer,Same Day,55.99,0.25,3,125.98
+G2-ORD-1817,2026-07-17,Jackets,Dallas,Dorothy Hill,Consumer,Same Day,119.99,0.25,3,269.98
+G2-ORD-1818,2026-07-18,Hoodies,Dallas,Larry Evans,Consumer,Standard,59.99,0.1,3,161.97
+G2-ORD-1819,2026-07-18,Jeans,Austin,Pamela Edwards,Consumer,Express,67.99,0.1,1,61.19
+G2-ORD-1820,2026-07-18,T-Shirts,Jacksonville,Jeffrey Torres,Consumer,Same Day,29.99,0.2,3,71.98
+G2-ORD-1821,2026-07-18,Sneakers,Charlotte,Samantha Gomez,Corporate,Standard,95.99,0.25,3,215.98
+G2-ORD-1484,2026-05-04,Jackets,San Francisco,Stephanie Rivera,Corporate,Standard,123.99,0.05,1,117.79
+G2-ORD-1823,2026-07-18,Jackets,Columbus,Edward Carter,Home Office,Express,124.99,0.2,2,199.98
+G2-ORD-1824,2026-07-19,Hoodies,Dallas,Angela Baker,Consumer,Standard,58.99,0.15,3,150.42
+G2-ORD-1825,2026-07-19,Hoodies,Charlotte,Laura Hall,Consumer,Standard,56.99,0.15,2,96.88
+G2-ORD-1826,2026-07-19,T-Shirts,Dallas,Brian Young,Home Office,Express,29.99,0.25,2,44.99
+G2-ORD-1827,2026-07-20,Jeans,Dallas,Kathleen Torres,Consumer,Express,73.99,0.1,2,133.18
+G2-ORD-1828,2026-07-20,Sneakers,Dallas,Jacob Turner,Corporate,Express,96.99,0.15,2,164.88
+G2-ORD-1829,2026-07-20,Caps,Charlotte,Dorothy Scott,Consumer,Standard,17.99,0.1,3,48.57
+G2-ORD-1830,2026-07-21,Hoodies,Austin,Angela King,Consumer,Standard,58.99,,2,106.18
+G2-ORD-1831,2026-07-21,T-Shirts,Dallas,Amy Cruz,Corporate,Same Day,24.99,0.1,1,22.49
+G2-ORD-1832,2026-07-21,Hoodies,Dallas,Scott Rivera,Corporate,Express,55.99,0.1,1,50.39
+G2-ORD-1833,2026-07-21,T-Shirts,Fort Worth,Larry Cruz,Corporate,Standard,22.99,0.15,2,39.08
+G2-ORD-1834,2026-07-21,Hoodies,Jacksonville,Cynthia Wright,Corporate,Express,58.99,0.2,3,141.58
+G2-ORD-1835,2026-07-21,Jeans,San Jose,Benjamin Nguyen,Consumer,Standard,70.99,0.25,3,159.73
+G2-ORD-1836,2026-07-22,Hoodies,Dallas,Katherine Carter,Consumer,Standard,56.99,,3,153.87
+G2-ORD-1837,2026-07-22,Sneakers,Dallas,Brian Young,Home Office,Same Day,97.99,0.1,2,176.38
+G2-ORD-1838,2026-07-22,T-Shirts,Dallas,Brandon Mitchell,Corporate,Express,28.99,0.15,3,73.92
+G2-ORD-1839,2026-07-22,Hoodies,Dallas,Larry Wright,Home Office,Standard,$54.99,0.15,1,46.74
+G2-ORD-1840,2026-07-22,T-Shirts,Dallas,Stephen Young,Consumer,Express,24.99,0.25,2,37.49
+G2-ORD-1841,2026-07-23,Caps,Dallas,Ronald Diaz,Consumer,Same Day,22.99,0.25,3,51.73
+G2-ORD-1842,2026-07-23,Jeans,Fort Worth,Rebecca Nelson,Consumer,Standard,70.99,0.1,3,191.67
+G2-ORD-1843,2026-07-23,Caps,San Francisco,Laura Allen,Home Office,Standard,22.99,0.15,1,19.54
+G2-ORD-1844,2026-07-23,Jackets,Jacksonville,Scott King,Consumer,Standard,122.99,0.2,2,196.78
+G2-ORD-1845,2026-07-23,Caps,Dallas,Amanda Wright,Consumer,Standard,17.99,0.1,3,48.57
+G2-ORD-1846,2026-07-23,Jeans,Dallas,Amy Phillips,Home Office,Same Day,69.99,0.15,3,178.47
+G2-ORD-1847,2026-07-23,T-Shirts,Columbus,Jonathan Allen,Consumer,Same Day,24.99,0.1,2,44.98
+G2-ORD-1848,2026-07-23,Hoodies,Jacksonville,Katherine Edwards,Consumer,Standard,54.99,0.2,3,131.98
+G2-ORD-1849,2026-07-23,Jackets,Dallas,Stephen Young,Consumer,Same Day,117.99,0.25,2,176.99
+G2-ORD-1850,2026-07-24,Hoodies,Dallas,Brian Reyes,Corporate,Standard,57.99,0.1,2,104.38
+G2-ORD-1851,2026-07-24,Hoodies,Dallas,Helen Turner,Consumer,Standard,52.99,,2,95.38
+G2-ORD-1852,2026-07-24,T-Shirts,Columbus,Eric Mitchell,Consumer,Standard,27.99,0.25,2,41.99
+G2-ORD-1853,2026-07-24,Sneakers,San Jose,Jacob Gomez,Corporate,Standard,97.99,0.15,2,166.58
+G2-ORD-1854,2026-07-24,Hoodies,Jacksonville,Edward Mitchell,Corporate,Standard,54.99,0.1,3,148.47
+G2-ORD-1855,2026-07-24,Hoodies,Austin,Dorothy Mitchell,Consumer,Same Day,58.99,0.15,3,150.42
+G2-ORD-1856,2026-07-25,T-Shirts,Dallas,Katherine Carter,Consumer,Standard,26.99,0.2,2,43.18
+G2-ORD-1857,2026-07-26,Hoodies,Dallas,Scott Rivera,Corporate,Standard,54.99,0.25,2,82.49
+G2-ORD-1858,2026-07-26,Jackets,Austin,Amanda Reyes,Home Office,Express,122.99,0.2,3,295.18
+G2-ORD-1859,2026-07-26,Jackets,Fort Worth,Katherine Diaz,Consumer,Standard,120.99,0.2,3,290.38
+G2-ORD-1860,2026-07-26,Hoodies,Dallas,Kathleen Torres,Consumer,Standard,55.99,0.1,3,151.17
+G2-ORD-1861,2026-07-26,T-Shirts,Dallas,Brandon Nguyen,Consumer,Standard,$24.99,0.25,2,37.49
+G2-ORD-1862,2026-07-26,T-Shirts,San Jose,Jonathan Young,Home Office,Standard,29.99,0.2,2,47.98
+G2-ORD-1863,2026-07-27,T-Shirts,Dallas,Dorothy Adams,Consumer,Standard,24.99,0.2,3,59.98
+G2-ORD-1864,2026-07-27,Hoodies,Dallas,Sharon Carter,Consumer,Standard,57.99,0.1,2,104.38
+G2-ORD-1865,2026-07-27,Jackets,Dallas,Anna Flores,Consumer,Standard,123.99,0.1,2,223.18
+G2-ORD-1866,2026-07-27,T-Shirts,Dallas,Jacob Turner,Corporate,Standard,22.99,0.1,2,41.38
+G2-ORD-1867,2026-07-28,Sneakers,Dallas,Brandon Green,Consumer,Express,93.99,0.25,3,211.48
+G2-ORD-1868,2026-07-28,Jeans,Dallas,Ronald Diaz,Consumer,Express,$71.99,0.15,3,183.57
+G2-ORD-1869,2026-07-28,Hoodies,Fort Worth,Brian Collins,Consumer,Express,54.99,0.15,2,93.48
+G2-ORD-1870,2026-07-28,T-Shirts,Jacksonville,Christopher Campbell,Corporate,Standard,23.99,0.2,2,38.38
+G2-ORD-1871,2026-07-28,Sneakers,Columbus,Brenda Adams,Consumer,Standard,94.99,,2,170.98
+G2-ORD-1872,2026-07-28,Hoodies,Dallas,Brandon Roberts,Consumer,Standard,53.99,0.1,3,145.77
+G2-ORD-1873,2026-08-01,Jeans,Charlotte,Gary Wright,Consumer,Same Day,82.99,0.05,1,78.84
+G2-ORD-1874,2026-08-01,Caps,San Francisco,Benjamin Torres,Consumer,Standard,22.99,0.0,1,22.99
+G2-ORD-1875,2026-08-02,Hoodies,Fort Worth,Katherine Diaz,Consumer,Standard,77.99,0.05,2,148.18
+G2-ORD-1876,2026-08-02,Hoodies,Dallas,Brandon Mitchell,Corporate,Standard,69.99,0.0,1,69.99
+G2-ORD-1877,2026-08-02,Sneakers,Austin,Brandon Parker,Consumer,Standard,105.99,0.05,1,100.69
+G2-ORD-1878,08/03/2026,Hoodies,Charlotte,Laura Torres,Consumer,Standard,73.99,0.0,1,73.99
+G2-ORD-1879,2026-08-03,Sneakers,Dallas,Kathleen Allen,Consumer,Same Day,101.99,0.1,2,183.58
+G2-ORD-1880,2026-08-03,Jackets,Dallas,Gary Phillips,Home Office,Express,121.99,0.0,1,121.99
+G2-ORD-1881,2026-08-03,T-Shirts,Columbus,Anna Campbell,Consumer,Standard,33.99,0.0,1,33.99
+G2-ORD-1882,2026-08-03,T-Shirts,Charlotte,Kathleen Flores,Consumer,Standard,27.99,0.1,1,25.19
+G2-ORD-1883,2026-08-04,Jackets,Charlotte,Scott Campbell,Consumer,Standard,126.99,0.0,1,126.99
+G2-ORD-1884,2026-08-04,Jeans,Jacksonville,Timothy Cruz,Home Office,Standard,75.99,0.1,2,136.78
+G2-ORD-1885,2026-08-04,Jackets,Charlotte,Sharon Mitchell,Consumer,Standard,122.99,0.1,1,110.69
+G2-ORD-1886,2026-08-04,T-Shirts,Jacksonville,Cynthia Wright,Corporate,Express,32.99,0.05,1,31.34
+G2-ORD-1887,2026-08-04,T-Shirts,Austin,Ryan Green,Home Office,Standard,32.99,0.1,2,59.38
+G2-ORD-1888,2026-08-04,Sneakers,Austin,Brian Baker,Home Office,Standard,102.99,0.1,1,92.69
+G2-ORD-1889,2026-08-04,T-Shirts,Columbus,Katherine Reyes,Corporate,Standard,33.99,0.0,1,33.99
+G2-ORD-1890,2026-08-05,Hoodies,Charlotte,Timothy Turner,Corporate,Standard,69.99,5%,1,66.49
+G2-ORD-1891,2026-08-05,T-Shirts,Fort Worth,Katherine Diaz,Consumer,Standard,26.99,0.0,1,26.99
+G2-ORD-1892,2026-08-05,Jackets,Charlotte,Laura Torres,Consumer,Standard,121.99,0.0,1,121.99
+G2-ORD-1893,2026-08-06,Caps,Dallas,George Gomez,Consumer,Standard,$28.99,0.05,1,27.54
+G2-ORD-1894,2026-08-06,Jeans,Dallas,Anna Green,Consumer,Standard,75.99,0.0,1,75.99
+G2-ORD-1895,2026-08-06,Caps,Jacksonville,Nicole Gomez,Corporate,Standard,28.99,0.05,1,27.54
+G2-ORD-1896,2026-08-06,Sneakers,Columbus,Katherine Allen,Consumer,Same Day,100.99,0.0,1,100.99
+G2-ORD-1897,2026-08-07,Sneakers,Columbus,Sharon King,Consumer,Standard,100.99,0.0,1,100.99
+G2-ORD-1898,2026-08-07,Hoodies,Dallas,Kathleen Torres,Consumer,Standard,69.99,0.05,1,66.49
+G2-ORD-1090,2026-01-26,Jackets,Dallas,Larry Wright,Home Office,Express,120.99,0.2,3,290.38
+G2-ORD-1900,2026-08-07,Caps,Charlotte,Gary Wright,Consumer,Standard,22.99,0.1,1,20.69
+G2-ORD-1901,2026-08-07,Hoodies,San Jose,Joshua Cruz,Consumer,Express,70.99,0.05,1,67.44
+G2-ORD-1902,2026-08-08,Jeans,Dallas,Amy Phillips,Home Office,Standard,73.99,0.1,1,66.59
+G2-ORD-1903,2026-08-08,Jackets,Jacksonville,Katherine Edwards,Consumer,Express,126.99,0.05,1,120.64
+G2-ORD-1904,2026-08-08,Sneakers,San Jose,Benjamin Nguyen,Consumer,Standard,99.99,0.0,1,99.99
+G2-ORD-1905,2026-08-08,Jeans,Jacksonville,Ryan Scott,Consumer,Standard,78.99,0.1,2,142.18
+G2-ORD-1906,2026-08-08,Jackets,Columbus,Shirley Edwards,Consumer,Standard,131.99,0.0,1,131.99
+G2-ORD-1907,2026-08-09,T-Shirts,Columbus,Edward Baker,Corporate,Standard,26.99,0.0,1,26.99
+G2-ORD-1908,2026-08-09,T-Shirts,Jacksonville,Jacob Allen,Consumer,Express,29.99,0.0,1,29.99
+G2-ORD-1909,2026-08-09,Jeans,Jacksonville,Scott Reyes,Corporate,Standard,73.99,,1,73.99
+G2-ORD-1910,2026-08-09,Jeans,Charlotte,Laura Hall,Consumer,Standard,75.99,0.05,1,72.19
+G2-ORD-1911,2026-08-09,T-Shirts,San Jose,Angela Torres,Consumer,Standard,34.99,0.05,2,66.48
+G2-ORD-1912,2026-08-10,Jeans,Jacksonville,Amy Hill,Corporate,Standard,73.99,0.05,1,70.29
+G2-ORD-1913,2026-08-11,Sneakers,Fort Worth,Brandon Rivera,Consumer,Standard,101.99,0.0,1,101.99
+G2-ORD-1914,2026-08-11,T-Shirts,Fort Worth,Brian Collins,Consumer,Standard,32.99,0.1,1,29.69
+G2-ORD-1915,2026-08-11,Jackets,Charlotte,Benjamin Gomez,Consumer,Same Day,120.99,0.0,1,120.99
+G2-ORD-1916,2026-08-11,T-Shirts,Charlotte,Helen Diaz,Corporate,Standard,29.99,0.05,2,56.98
+G2-ORD-1917,2026-08-12,Caps,San Jose,George Cruz,Corporate,Express,26.99,0.0,1,26.99
+G2-ORD-1918,2026-08-12,Jeans,Fort Worth,Ryan Torres,Home Office,Standard,72.99,0.1,2,131.38
+G2-ORD-1919,2026-08-12,Hoodies,Fort Worth,Ryan Torres,Home Office,Standard,70.99,0.05,1,67.44
+G2-ORD-1920,2026-08-13,T-Shirts,Fort Worth,Timothy Wright,Home Office,Standard,36.99,0.0,1,36.99
+G2-ORD-1921,2026-08-13,Hoodies,San Jose,Benjamin Phillips,Consumer,Standard,73.99,0.1,1,66.59
+G2-ORD-1922,08/13/2026,T-Shirts,Fort Worth,Jeffrey Rivera,Consumer,Standard,35.99,0.1,1,32.39
+G2-ORD-1923,2026-08-13,Jackets,Austin,Pamela Edwards,Consumer,Standard,119.99,0.0,1,119.99
+G2-ORD-1924,2026-08-14,Hoodies,San Jose,Amy Collins,Home Office,Standard,77.99,0.1,1,70.19
+G2-ORD-1925,2026-08-14,Jeans,Columbus,Nicholas Hill,Consumer,Standard,82.99,0.05,1,78.84
+G2-ORD-1926,2026-08-14,Hoodies,Charlotte,Gary Edwards,Consumer,Standard,69.99,0.05,1,66.49
+G2-ORD-1957,2026-08-19,Jackets,Charlotte,Jeffrey Carter,Consumer,Express,128.99,0.1,2,232.18
+G2-ORD-1928,2026-08-14,T-Shirts,Dallas,Christopher Gomez,Home Office,Express,31.99,0.1,2,57.58
+G2-ORD-1929,2026-08-14,Jackets,Charlotte,Kathleen Evans,Corporate,Same Day,127.99,0.05,2,243.18
+G2-ORD-1930,2026-08-14,Sneakers,Jacksonville,Joshua Flores,Consumer,Same Day,103.99,0.05,1,98.79
+G2-ORD-1931,2026-08-15,T-Shirts,Dallas,Jacob Turner,Corporate,Standard,$27.99,0.0,1,27.99
+G2-ORD-1932,2026-08-15,Jeans,Jacksonville,Edward Mitchell,Corporate,Standard,73.99,0.1,2,133.18
+G2-ORD-1933,2026-08-15,Caps,Jacksonville,Edward Edwards,Consumer,Express,31.99,0.05,1,30.39
+G2-ORD-1934,2026-08-15,T-Shirts,Austin,Nicholas Turner,Corporate,Same Day,32.99,0.0,1,32.99
+G2-ORD-1935,2026-08-15,Jeans,Dallas,Scott Diaz,Home Office,Standard,75.99,,2,151.98
+G2-ORD-1936,2026-08-15,Caps,Jacksonville,Justin Cruz,Consumer,Standard,24.99,0.1,1,22.49
+G2-ORD-1937,2026-08-15,T-Shirts,San Jose,Jonathan Young,Home Office,Standard,27.99,0.0,1,27.99
+G2-ORD-1938,2026-08-15,Jeans,Jacksonville,Pamela Turner,Consumer,Standard,72.99,0.05,1,69.34
+G2-ORD-1939,2026-08-15,T-Shirts,Charlotte,Sharon Mitchell,Consumer,Standard,28.99,0.05,2,55.08
+G2-ORD-1940,2026-08-16,Jackets,Austin,George Turner,Corporate,Standard,126.99,0.05,1,120.64
+G2-ORD-1941,2026-08-16,Sneakers,Dallas,Angela Nelson,Corporate,Same Day,102.99,0.1,2,185.38
+G2-ORD-1942,2026-08-16,T-Shirts,Austin,Ryan Campbell,Corporate,Standard,28.99,0.1,1,26.09
+G2-ORD-1943,2026-08-16,Jeans,Fort Worth,Scott Roberts,Corporate,Standard,75.99,0.0,1,75.99
+G2-ORD-1944,2026-08-17,T-Shirts,Jacksonville,Christopher Campbell,Corporate,Same Day,33.99,0.1,1,30.59
+G2-ORD-1945,2026-08-17,Hoodies,Fort Worth,Cynthia Scott,Corporate,Express,79.99,0.05,1,75.99
+G2-ORD-1946,2026-08-17,Jackets,Dallas,Anna Green,Consumer,Standard,129.99,0.05,1,123.49
+G2-ORD-1947,2026-08-18,Hoodies,Jacksonville,Justin Mitchell,Consumer,Express,76.99,0.0,1,76.99
+G2-ORD-1948,2026-08-18,Jackets,San Jose,Benjamin Phillips,Consumer,Standard,127.99,0.1,1,115.19
+G2-ORD-1949,2026-08-18,Hoodies,Jacksonville,Pamela Scott,Corporate,Same Day,74.99,0.0,1,74.99
+G2-ORD-1950,2026-08-18,T-Shirts,Columbus,Nicole Edwards,Corporate,Express,27.99,0.05,1,26.59
+G2-ORD-1951,2026-08-19,Jeans,Charlotte,Laura Torres,Consumer,Same Day,77.99,0.1,2,140.38
+G2-ORD-1952,2026-08-19,Jeans,,Angela Wright,Consumer,Express,76.99,0.1,2,138.58
+G2-ORD-1953,2026-08-19,Jackets,San Jose,Benjamin Nguyen,Consumer,Standard,127.99,0.1,2,230.38
+G2-ORD-1954,2026-08-19,Caps,San Jose,Ronald Gomez,Consumer,Standard,25.99,0.0,1,25.99
+G2-ORD-1955,2026-08-19,Caps,Columbus,Angela Wright,Consumer,Standard,22.99,0.1,2,41.38
+G2-ORD-1956,2026-08-19,Sneakers, Austin ,Timothy Nguyen,Corporate,Standard,104.99,0.0,1,104.99
+G2-ORD-1957,2026-08-19,Jackets,Charlotte,Jeffrey Carter,Consumer,Express,128.99,0.1,2,232.18
+G2-ORD-1958,2026-08-20,Hoodies,Fort Worth,Larry Cruz,Corporate,Standard,75.99,0.0,1,75.99
+G2-ORD-1959,2026-08-20,Jeans,Charlotte,Scott Campbell,Consumer,Express,73.99,0.05,1,70.29
+G2-ORD-1960,2026-08-20,Caps,Jacksonville,Larry Baker,Consumer,Express,25.99,0.1,2,46.78
+G2-ORD-1961,2026-08-21,Jackets,San Francisco,Angela Flores,Home Office,Standard,126.99,0.1,2,228.58
+G2-ORD-1962,2026-08-21,T-Shirts, San Jose ,Benjamin Hall,Consumer,Same Day,31.99,0.0,1,31.99
+G2-ORD-1963,2026-08-21,Jackets,San Jose,George Hall,Consumer,Standard,128.99,0.05,1,122.54
+G2-ORD-1964,2026-08-21,T-Shirts,Austin,Larry Green,Consumer,Same Day,29.99,0.05,1,28.49
+G2-ORD-1965,2026-08-22,Jeans,Columbus,Jonathan Allen,Consumer,Express,73.99,0.1,2,133.18
+G2-ORD-1966,2026-08-22,Jeans,Columbus,Nicholas Hill,Consumer,Standard,78.99,0.0,1,78.99
+G2-ORD-1967,2026-08-22,Jackets, Jacksonville,Justin Mitchell,Consumer,Standard,122.99,0.05,1,116.84
+G2-ORD-1968,2026-08-22,Hoodies,San Jose,Ryan Wright,Consumer,Express,67.99,0.1,2,122.38
+G2-ORD-1969,2026-08-22,Jeans,Fort Worth,Larry Reyes,Corporate,Express,75.99,0.0,1,75.99
+G2-ORD-1970,2026-08-22,Sneakers,Austin,Jeffrey Young,Corporate,Same Day,97.99,0.0,1,97.99
+G2-ORD-1971,2026-08-23,Jeans,San Jose,Angela Torres,Consumer,Express,77.99,0.05,1,74.09
+G2-ORD-1972,2026-08-23,Jeans,San Jose,Cynthia Mitchell,Home Office,Standard,79.99,0.1,2,143.98
+G2-ORD-1973,2026-08-23,T-Shirts,San Jose,George Young,Consumer,Standard,$29.99,0.0,1,29.99
+G2-ORD-1974,2026-08-24,T-Shirts,Austin,Christopher Collins,Consumer,Standard,26.99,0.05,1,25.64
+G2-ORD-1975,2026-08-24,Hoodies,Austin,Brenda Carter,Consumer,Standard,72.99,0.0,1,72.99
+G2-ORD-1976,2026-08-24,Jackets,Charlotte,Samantha Turner,Corporate,Same Day,130.99,0.0,1,130.99
+G2-ORD-1977,2026-08-24,Caps,Fort Worth,Edward Gomez,Corporate,Same Day,29.99,0.05,1,28.49
+G2-ORD-1978,2026-08-25,Sneakers,Fort Worth,Amanda Evans,Home Office,Standard,99.99,0.0,1,99.99
+G2-ORD-1979,2026-08-25,Jackets,Jacksonville,Larry Baker,Consumer,Standard,126.99,0.05,1,120.64
+G2-ORD-1980,2026-08-25,Sneakers,San Jose,Angela Torres,Consumer,Same Day,102.99,0.0,1,102.99
+G2-ORD-1981,2026-08-25,T-Shirts,Columbus,Ronald Allen,Consumer,Express,31.99,0.0,1,31.99
+G2-ORD-1982,2026-08-25,Jackets,Fort Worth,Pamela Baker,Consumer,Standard,126.99,0.05,2,241.28
+G2-ORD-1983,2026-08-25,T-Shirts,Dallas,Larry Evans,Consumer,Express,28.99,0.05,1,27.54
+G2-ORD-1984,2026-08-25,T-Shirts,San Jose,George Hall,Consumer,Standard,29.99,0.1,3,80.97
+G2-ORD-1985,2026-08-25,T-Shirts,Dallas,Larry Evans,Consumer,Same Day,28.99,0.0,1,28.99
+G2-ORD-1986,2026-08-25,Jackets,San Jose,Anna Phillips,Corporate,Standard,127.99,0.0,1,127.99
+G2-ORD-1987,2026-08-25,Hoodies,Austin,Amy Turner,Consumer,Standard,78.99,0.1,1,71.09
+G2-ORD-1988,2026-08-26,Caps,Fort Worth,Amanda Evans,Home Office,Standard,25.99,0.0,1,25.99
+G2-ORD-1989,2026-08-26,T-Shirts,Austin,Stephanie Cruz,Consumer,Standard,32.99,0.1,1,29.69
+G2-ORD-1990,2026-08-26,Caps,Charlotte,Kathleen King,Home Office,Same Day,19.99,0.0,1,19.99
+G2-ORD-1991,2026-08-26,Sneakers,Charlotte,Kathleen King,Home Office,Standard,99.99,0.05,1,94.99
+G2-ORD-1992,2026-08-26,Sneakers,San Jose,Cynthia Allen,Corporate,Standard,100.99,0.05,1,95.94
+G2-ORD-1993,2026-08-26,T-Shirts,Austin,Stephanie Collins,Corporate,Standard,32.99,0.0,1,32.99
+G2-ORD-1994,2026-08-27,Jeans,Dallas,Rebecca Gomez,Consumer,Standard,77.99,0.1,1,70.19
+G2-ORD-1995,2026-08-27,Sneakers,Jacksonville,Nicholas Cruz,Corporate,Standard,101.99,0.05,1,96.89
+G2-ORD-1996,2026-08-27,Sneakers,Fort Worth,Jacob Parker,Corporate,Standard,101.99,0.05,1,96.89
+G2-ORD-1997,2026-08-27,T-Shirts,Jacksonville,Larry Baker,Consumer,Standard,27.99,0.0,1,27.99
+G2-ORD-1998,2026-08-28,Sneakers,Jacksonville,Jacob Hill,Consumer,Same Day,100.99,0.05,1,95.94
+G2-ORD-1999,2026-08-28,Sneakers,San Jose,Laura Diaz,Consumer,Standard,99.99,0.05,1,94.99
+G2-ORD-2000,2026-08-28,T-Shirts,Columbus,Angela Wright,Consumer,Standard,26.99,0.1,1,24.29
